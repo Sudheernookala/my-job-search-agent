@@ -1,7 +1,34 @@
 {
- "generated_at": "2026-11-28T17:04:42+00:00",
+ "generated_at": "2026-11-29T17:04:02+00:00",
  "retention_days": 30,
  "jobs": [
+  {
+   "date_found": "2026-11-29",
+   "source": "Jobicy",
+   "company": "Nebius",
+   "location": "Europe,  Israel",
+   "title": "Senior Site Reliability Engineer (DevTools)",
+   "tech_stack": "Java",
+   "contact_info": "https://jobicy.com/jobs/164785-senior-site-reliability-engineer-devtools-2"
+  },
+  {
+   "date_found": "2026-11-29",
+   "source": "Jobicy",
+   "company": "Nebius",
+   "location": "Europe",
+   "title": "Senior Application Security Engineer",
+   "tech_stack": "Java",
+   "contact_info": "https://jobicy.com/jobs/164762-senior-application-security-engineer-6"
+  },
+  {
+   "date_found": "2026-11-29",
+   "source": "Jobicy",
+   "company": "Maze",
+   "location": "Canada,  Ireland,  Netherlands,  Portugal,  Spain,  UK",
+   "title": "Senior Full Stack Product Engineer (TypeScript)",
+   "tech_stack": "React, TypeScript, Kubernetes, AWS",
+   "contact_info": "https://jobicy.com/jobs/151824-senior-full-stack-product-engineer-typescript"
+  },
   {
    "date_found": "2026-11-28",
    "source": "Jobicy",
@@ -1243,24 +1270,6 @@
    "title": "Senior Software Engineer (Fullstack) - Merchant EMEA",
    "tech_stack": "Java, React, TypeScript, Kafka, Docker, Kubernetes, AWS",
    "contact_info": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/senior-software-engineer-fullstack-merchant-emea-london-1521"
-  },
-  {
-   "date_found": "2026-10-30",
-   "source": "Arbeitnow",
-   "company": "Tebi",
-   "location": "Amsterdam",
-   "title": "Senior Backend Engineer",
-   "tech_stack": "Java, Kafka, Docker",
-   "contact_info": "https://www.arbeitnow.nl/jobs/companies/tebi/senior-backend-engineer-amsterdam-465520"
-  },
-  {
-   "date_found": "2026-10-30",
-   "source": "Arbeitnow",
-   "company": "Gridty",
-   "location": "Cologne",
-   "title": "Lead Software Engineer / Energie-Startup (m/w/d)",
-   "tech_stack": "React, TypeScript, Docker",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/gridty/lead-software-engineer-energie-startup-cologne-32422"
   }
  ]
 }
