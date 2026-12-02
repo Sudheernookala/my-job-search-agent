@@ -1,7 +1,43 @@
 {
- "generated_at": "2026-11-30T21:35:00+00:00",
+ "generated_at": "2026-12-02T05:59:57+00:00",
  "retention_days": 30,
  "jobs": [
+  {
+   "date_found": "2026-12-02",
+   "source": "Arbeitnow",
+   "company": "TechBiz Global GmbH",
+   "location": "Remote job",
+   "title": "Senior/Leading Software Engineer (fintech)",
+   "tech_stack": "Angular, React, TypeScript, Docker, AWS",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/techbiz-global-gmbh/remote-senior-leading-software-engineer-fintech-berlin-499435"
+  },
+  {
+   "date_found": "2026-12-02",
+   "source": "Arbeitnow",
+   "company": "Kraken",
+   "location": "United Kingdom",
+   "title": "Senior Software Engineer - Web/Mobile - Kraken Pro",
+   "tech_stack": "Java, React, TypeScript",
+   "contact_info": "https://www.arbeitnow.co.uk/jobs/companies/kraken/senior-software-engineer-web-mobile-kraken-pro-london-432066"
+  },
+  {
+   "date_found": "2026-12-02",
+   "source": "Jobicy",
+   "company": "Dropbox",
+   "location": "Poland",
+   "title": "Full Stack Product Software Engineer",
+   "tech_stack": "Angular, React",
+   "contact_info": "https://jobicy.com/jobs/165217-full-stack-product-software-engineer-2"
+  },
+  {
+   "date_found": "2026-12-02",
+   "source": "Arbeitnow",
+   "company": "Decathlontechnology",
+   "location": "Lille, Upline, Nord",
+   "title": "Engineering Manager - Digital Payment (f/m/d)",
+   "tech_stack": "React, TypeScript, Docker",
+   "contact_info": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/engineering-manager-digital-payment-lille-upline-nord-491780"
+  },
   {
    "date_found": "2026-11-30",
    "source": "Arbeitnow",
@@ -1207,42 +1243,6 @@
    "title": "Front End Developer",
    "tech_stack": "React",
    "contact_info": "https://www.arbeitnow.nl/jobs/companies/envalior/front-end-developer-geleen-51582"
-  },
-  {
-   "date_found": "2026-11-01",
-   "source": "Arbeitnow",
-   "company": "Researchgate",
-   "location": "Berlin",
-   "title": "Senior Frontend Engineer - React",
-   "tech_stack": "React, TypeScript",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/researchgate/senior-frontend-engineer-react-berlin-436621"
-  },
-  {
-   "date_found": "2026-11-01",
-   "source": "Arbeitnow",
-   "company": "Finom",
-   "location": "Netherlands",
-   "title": "Engineering Manager",
-   "tech_stack": "Java, React, Kafka, Kubernetes",
-   "contact_info": "https://www.arbeitnow.nl/jobs/companies/finom/engineering-manager-netherlands-239043"
-  },
-  {
-   "date_found": "2026-11-01",
-   "source": "Arbeitnow",
-   "company": "ecosio",
-   "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
-   "title": "Full Stack Developer - Java & React (f/m/d)",
-   "tech_stack": "Java, Spring Boot, Angular, React, TypeScript, Kubernetes, AWS",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-full-stack-developer-java-react-120706"
-  },
-  {
-   "date_found": "2026-11-01",
-   "source": "Arbeitnow",
-   "company": "Bigblue",
-   "location": "Paris",
-   "title": "Senior Software Engineer",
-   "tech_stack": "Java, React, TypeScript, Kubernetes",
-   "contact_info": "https://www.arbeitnow.fr/jobs/companies/bigblue/senior-software-engineer-paris-80586"
   }
  ]
 }
