@@ -1,7 +1,16 @@
 {
- "generated_at": "2026-12-02T05:59:57+00:00",
+ "generated_at": "2026-12-03T10:29:24+00:00",
  "retention_days": 30,
  "jobs": [
+  {
+   "date_found": "2026-12-03",
+   "source": "Arbeitnow",
+   "company": "Neuverge Tron",
+   "location": "Munich, Germany",
+   "title": "Senior Backend Engineer (Java) — IoT Remote Monitoring & Energy Management System",
+   "tech_stack": "Java, Spring Boot, React, Kafka, Docker, Kubernetes, AWS",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/neuverge-tron/senior-backend-engineer-java-iot-remote-monitoring-energy-management-system-munich-92694"
+  },
   {
    "date_found": "2026-12-02",
    "source": "Arbeitnow",
@@ -1198,51 +1207,6 @@
    "title": "Staff Software Engineer",
    "tech_stack": "Java, Angular, React, TypeScript, Kafka, Docker, Kubernetes, AWS",
    "contact_info": "https://jobicy.com/jobs/157993-staff-software-engineer-14"
-  },
-  {
-   "date_found": "2026-11-03",
-   "source": "Arbeitnow",
-   "company": "MRP My Recruitment Partners",
-   "location": "Berlin",
-   "title": "Senior Fullstack-Entwickler (m/w/d) – PHP/Symfony & React",
-   "tech_stack": "React, Docker",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/mrp-my-recruitment-partners/senior-fullstack-entwickler-php-symfony-react-berlin-196397"
-  },
-  {
-   "date_found": "2026-11-03",
-   "source": "Arbeitnow",
-   "company": "freshcells systems engineering GmbH",
-   "location": "Düsseldorf",
-   "title": "Senior Fullstack Engineer (H/U/M/A/N) full-time (remote/hybrid)",
-   "tech_stack": "Angular, React, TypeScript, Docker, Kubernetes",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/freshcells-systems-engineering-gmbh/senior-fullstack-engineer-a-n-full-time-remote-hybrid-dusseldorf-237524"
-  },
-  {
-   "date_found": "2026-11-03",
-   "source": "Arbeitnow",
-   "company": "Exeon Analytics",
-   "location": "Remote job",
-   "title": "Senior Frontend Developer",
-   "tech_stack": "React, TypeScript, Docker",
-   "contact_info": "https://www.arbeitnow.ch/jobs/companies/exeon-analytics/remote-senior-frontend-developer-zurich-193922"
-  },
-  {
-   "date_found": "2026-11-03",
-   "source": "Arbeitnow",
-   "company": "Envalior",
-   "location": "Geleen, Netherlands",
-   "title": "Senior Tech Lead DXP",
-   "tech_stack": "React",
-   "contact_info": "https://www.arbeitnow.nl/jobs/companies/envalior/senior-tech-lead-dxp-geleen-334709"
-  },
-  {
-   "date_found": "2026-11-03",
-   "source": "Arbeitnow",
-   "company": "Envalior",
-   "location": "Geleen, Netherlands",
-   "title": "Front End Developer",
-   "tech_stack": "React",
-   "contact_info": "https://www.arbeitnow.nl/jobs/companies/envalior/front-end-developer-geleen-51582"
   }
  ]
 }
