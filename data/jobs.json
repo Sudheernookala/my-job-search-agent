@@ -1,7 +1,34 @@
 {
- "generated_at": "2026-12-03T10:29:24+00:00",
+ "generated_at": "2026-12-04T17:13:52+00:00",
  "retention_days": 30,
  "jobs": [
+  {
+   "date_found": "2026-12-04",
+   "source": "Arbeitnow",
+   "company": "Solactive AG",
+   "location": "Berlin",
+   "title": "Senior Fullstack Software Engineer, Analyze & Report (f/m/d)",
+   "tech_stack": "Java, Spring Boot, TypeScript, Kafka, Docker, AWS",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/solactive-ag/senior-fullstack-software-engineer-analyze-report-berlin-172992"
+  },
+  {
+   "date_found": "2026-12-04",
+   "source": "Jobicy",
+   "company": "Playson",
+   "location": "Europe,  Ukraine",
+   "title": "Senior Game Developer",
+   "tech_stack": "TypeScript",
+   "contact_info": "https://jobicy.com/jobs/152046-senior-game-developer"
+  },
+  {
+   "date_found": "2026-12-04",
+   "source": "Arbeitnow",
+   "company": "Gridty",
+   "location": "Cologne",
+   "title": "(Lead-) Software Engineer / Energie-Startup (m/w/d)",
+   "tech_stack": "React, TypeScript, Docker",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/gridty/lead-software-engineer-energie-startup-cologne-255878"
+  },
   {
    "date_found": "2026-12-03",
    "source": "Arbeitnow",
@@ -1117,96 +1144,6 @@
    "title": "Senior Full-Stack Engineer (m/f/d)",
    "tech_stack": "React, TypeScript, Docker, AWS",
    "contact_info": "https://www.arbeitnow.com/jobs/companies/buying-labs/senior-full-stack-engineer-hamburg-62754"
-  },
-  {
-   "date_found": "2026-11-04",
-   "source": "Arbeitnow",
-   "company": "Whitevision B.V.",
-   "location": "Breda, Noord-Brabant, Nederland",
-   "title": "Senior Implementatie Consultant SaaS, €4.250 – €6.000 | Breda",
-   "tech_stack": "Java, Spring Boot",
-   "contact_info": "https://www.arbeitnow.nl/jobs/companies/whitevision-bv/senior-implementatie-consultant-saas-eur4250-eur6000-breda-81317"
-  },
-  {
-   "date_found": "2026-11-04",
-   "source": "Arbeitnow",
-   "company": "Whitevision B.V.",
-   "location": "Zoetermeer, Zuid-Holland, Nederland",
-   "title": "Senior Implementatie Consultant SaaS, €4.250 – €6.000 | Zoetermeer",
-   "tech_stack": "Java, Spring Boot",
-   "contact_info": "https://www.arbeitnow.nl/jobs/companies/whitevision-bv/senior-implementatie-consultant-saas-eur4250-eur6000-zoetermeer-216556"
-  },
-  {
-   "date_found": "2026-11-04",
-   "source": "Arbeitnow",
-   "company": "virtual7 GmbH",
-   "location": "Hamburg, Hamburg, Deutschland",
-   "title": "Senior Java Fullstack Developer (m/w/d)",
-   "tech_stack": "Java, React, TypeScript, Docker, Kubernetes",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-329852"
-  },
-  {
-   "date_found": "2026-11-04",
-   "source": "Arbeitnow",
-   "company": "virtual7 GmbH",
-   "location": "Hamburg, Hamburg, Deutschland",
-   "title": "(Senior) Java Fullstack Developer (m/w/d)",
-   "tech_stack": "Java, React",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-326445"
-  },
-  {
-   "date_found": "2026-11-04",
-   "source": "Arbeitnow",
-   "company": "Vexcash AG",
-   "location": "Berlin",
-   "title": "Software Developer .NET C# (all genders)",
-   "tech_stack": "TypeScript",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/vexcash-ag/software-developer-net-c-all-genders-berlin-300964"
-  },
-  {
-   "date_found": "2026-11-04",
-   "source": "Jobicy",
-   "company": "Twilio",
-   "location": "UK",
-   "title": "Senior Solutions Engineer",
-   "tech_stack": "Java, Angular, React",
-   "contact_info": "https://jobicy.com/jobs/158299-senior-solutions-engineer"
-  },
-  {
-   "date_found": "2026-11-04",
-   "source": "Jobicy",
-   "company": "Playson",
-   "location": "Europe,  Ukraine",
-   "title": "Senior Game Developer",
-   "tech_stack": "TypeScript",
-   "contact_info": "https://jobicy.com/jobs/152046-senior-game-developer"
-  },
-  {
-   "date_found": "2026-11-04",
-   "source": "Arbeitnow",
-   "company": "mirakllabs",
-   "location": "Paris",
-   "title": "Software Engineer Intern - Ads",
-   "tech_stack": "Java, Spring Boot, Kafka, Docker",
-   "contact_info": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/software-engineer-intern-ads-paris-132493"
-  },
-  {
-   "date_found": "2026-11-04",
-   "source": "Jobicy",
-   "company": "Dropbox",
-   "location": "Poland",
-   "title": "Full Stack Product Software Engineer",
-   "tech_stack": "Angular, React",
-   "contact_info": "https://jobicy.com/jobs/157873-full-stack-product-software-engineer"
-  },
-  {
-   "date_found": "2026-11-04",
-   "source": "Jobicy",
-   "company": "Bloomreach",
-   "location": "Europe",
-   "title": "Staff Software Engineer",
-   "tech_stack": "Java, Angular, React, TypeScript, Kafka, Docker, Kubernetes, AWS",
-   "contact_info": "https://jobicy.com/jobs/157993-staff-software-engineer-14"
   }
  ]
 }
