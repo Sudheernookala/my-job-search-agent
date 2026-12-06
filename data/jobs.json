@@ -1,7 +1,97 @@
 {
- "generated_at": "2026-12-05T17:23:13+00:00",
+ "generated_at": "2026-12-06T17:21:49+00:00",
  "retention_days": 30,
  "jobs": [
+  {
+   "date_found": "2026-12-06",
+   "source": "Jobicy",
+   "company": "Sporty Group",
+   "location": "Europe",
+   "title": "Frontend Engineering Team Lead - MarTech",
+   "tech_stack": "Java, Spring Boot, TypeScript, Kubernetes, AWS",
+   "contact_info": "https://jobicy.com/jobs/149869-frontend-engineering-team-lead-martech"
+  },
+  {
+   "date_found": "2026-12-06",
+   "source": "Arbeitnow",
+   "company": "Solactive AG",
+   "location": "Berlin",
+   "title": "Senior Fullstack Software Engineer, Analyze & Report (f/m/d)",
+   "tech_stack": "Java, Spring Boot, TypeScript, Kafka, Docker, AWS",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/solactive-ag/senior-fullstack-software-engineer-analyze-report-berlin-2083"
+  },
+  {
+   "date_found": "2026-12-06",
+   "source": "Arbeitnow",
+   "company": "Solactive AG",
+   "location": "Berlin",
+   "title": "Staff Software Engineer (m/f/d)",
+   "tech_stack": "Java, React, TypeScript",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/solactive-ag/staff-software-engineer-berlin-98899"
+  },
+  {
+   "date_found": "2026-12-06",
+   "source": "Arbeitnow",
+   "company": "samedi GmbH",
+   "location": "Berlin",
+   "title": "Senior Software Engineer (d/f/m)",
+   "tech_stack": "Docker, Kubernetes",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/samedi-gmbh/senior-software-engineer-berlin-214911"
+  },
+  {
+   "date_found": "2026-12-06",
+   "source": "Arbeitnow",
+   "company": "Roku",
+   "location": "Cambridge",
+   "title": "Sr Software Engineer, Ads Auctions & Marketplace Optimization",
+   "tech_stack": "Java, React",
+   "contact_info": "https://www.arbeitnow.co.uk/jobs/companies/roku/sr-software-engineer-ads-auctions-marketplace-optimization-cambridge-436852"
+  },
+  {
+   "date_found": "2026-12-06",
+   "source": "Arbeitnow",
+   "company": "Payter B.V.",
+   "location": "Rotterdam, Zuid-Holland, Nederland",
+   "title": "Full Stack Tech Lead",
+   "tech_stack": "Java, Angular, TypeScript, Kafka, Kubernetes",
+   "contact_info": "https://www.arbeitnow.nl/jobs/companies/payter-bv/full-stack-tech-lead-rotterdam-396200"
+  },
+  {
+   "date_found": "2026-12-06",
+   "source": "Arbeitnow",
+   "company": "Buying Labs",
+   "location": "Hamburg",
+   "title": "Senior Full-Stack Engineer (m/f/d)",
+   "tech_stack": "React, TypeScript, Docker, AWS",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/buying-labs/senior-full-stack-engineer-hamburg-267426"
+  },
+  {
+   "date_found": "2026-12-06",
+   "source": "Arbeitnow",
+   "company": "Buying Labs",
+   "location": "Hamburg",
+   "title": "Product Engineer (m/f/d)",
+   "tech_stack": "React, TypeScript, Docker, AWS",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/buying-labs/product-engineer-hamburg-472453"
+  },
+  {
+   "date_found": "2026-12-06",
+   "source": "Arbeitnow",
+   "company": "Buying Labs",
+   "location": "Hamburg",
+   "title": "Product Engineer (m/w/d)",
+   "tech_stack": "React, TypeScript, Docker, AWS",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/buying-labs/product-engineer-hamburg-65201"
+  },
+  {
+   "date_found": "2026-12-06",
+   "source": "Arbeitnow",
+   "company": "Buchner & Partner GmbH",
+   "location": "Kiel",
+   "title": "Mid/Senior Full-Stack-Developer (w/m/d) Deutsch Level C1",
+   "tech_stack": "Java, Angular, TypeScript",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/buchner-partner-gmbh/mid-senior-full-stack-developer-deutsch-level-c1-kiel-310394"
+  },
   {
    "date_found": "2026-12-05",
    "source": "Arbeitnow",
@@ -1090,42 +1180,6 @@
    "title": "(Senior) Fullstack Engineer (F/M/*)",
    "tech_stack": "Java, Spring Boot",
    "contact_info": "https://www.arbeitnow.com/jobs/companies/amber/senior-fullstack-engineer-f-m-aachen-413975"
-  },
-  {
-   "date_found": "2026-11-06",
-   "source": "Arbeitnow",
-   "company": "TecFox GmbH",
-   "location": "Berlin",
-   "title": "Senior Frontend-Softwareentwickler (m/w/d)",
-   "tech_stack": "Java, Spring Boot, Angular, React, TypeScript",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/tecfox-gmbh/senior-frontend-softwareentwickler-berlin-92048"
-  },
-  {
-   "date_found": "2026-11-06",
-   "source": "Arbeitnow",
-   "company": "TecFox GmbH",
-   "location": "Berlin",
-   "title": "Senior Fullstack-Softwareentwickler (m/w/d)",
-   "tech_stack": "Java, Spring Boot, Angular, React, Kafka, Docker, Kubernetes, AWS",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/tecfox-gmbh/senior-fullstack-softwareentwickler-berlin-291624"
-  },
-  {
-   "date_found": "2026-11-06",
-   "source": "Jobicy",
-   "company": "Sporty Group",
-   "location": "Europe",
-   "title": "Frontend Engineering Team Lead - MarTech",
-   "tech_stack": "Java, Spring Boot, TypeScript, Kubernetes, AWS",
-   "contact_info": "https://jobicy.com/jobs/149869-frontend-engineering-team-lead-martech"
-  },
-  {
-   "date_found": "2026-11-06",
-   "source": "Arbeitnow",
-   "company": "planetlabs",
-   "location": "Berlin",
-   "title": "Solutions Architect I, Professional Services",
-   "tech_stack": "React, AWS",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/planetlabs/solutions-architect-i-professional-services-berlin-456243"
   }
  ]
 }
