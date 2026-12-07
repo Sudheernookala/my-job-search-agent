@@ -1,7 +1,34 @@
 {
- "generated_at": "2026-12-06T17:21:49+00:00",
+ "generated_at": "2026-12-07T22:01:38+00:00",
  "retention_days": 30,
  "jobs": [
+  {
+   "date_found": "2026-12-07",
+   "source": "Jobicy",
+   "company": "Twilio",
+   "location": "Ireland,  Spain,  UK",
+   "title": "Presales Engineer",
+   "tech_stack": "Java, Angular, React",
+   "contact_info": "https://jobicy.com/jobs/167880-presales-engineer-3"
+  },
+  {
+   "date_found": "2026-12-07",
+   "source": "Jobicy",
+   "company": "saas.group",
+   "location": "Europe",
+   "title": "Lead Software Engineer",
+   "tech_stack": "Java",
+   "contact_info": "https://jobicy.com/jobs/167812-lead-software-engineer-3"
+  },
+  {
+   "date_found": "2026-12-07",
+   "source": "Arbeitnow",
+   "company": "Quantum-Systems GmbH",
+   "location": "Rostock, Mecklenburg-Vorpommern, Germany",
+   "title": "Lead Frontend Developer (m/f/d)",
+   "tech_stack": "React, TypeScript",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/lead-frontend-developer-rostock-358741"
+  },
   {
    "date_found": "2026-12-06",
    "source": "Jobicy",
@@ -1162,24 +1189,6 @@
    "title": "Web Developer",
    "tech_stack": "React, TypeScript",
    "contact_info": "https://jobicy.com/jobs/159606-web-developer"
-  },
-  {
-   "date_found": "2026-11-07",
-   "source": "Arbeitnow",
-   "company": "Camunda",
-   "location": "Remote",
-   "title": "Senior Forward Deployed Engineer - Canada",
-   "tech_stack": "Java, React",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-forward-deployed-engineer-canada-170128"
-  },
-  {
-   "date_found": "2026-11-07",
-   "source": "Arbeitnow",
-   "company": "Amber",
-   "location": "Aachen",
-   "title": "(Senior) Fullstack Engineer (F/M/*)",
-   "tech_stack": "Java, Spring Boot",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/amber/senior-fullstack-engineer-f-m-aachen-413975"
   }
  ]
 }
