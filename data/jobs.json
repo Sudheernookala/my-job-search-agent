@@ -1,7 +1,16 @@
 {
- "generated_at": "2026-12-07T22:01:38+00:00",
+ "generated_at": "2026-12-08T20:42:06+00:00",
  "retention_days": 30,
  "jobs": [
+  {
+   "date_found": "2026-12-08",
+   "source": "Jobicy",
+   "company": "Canonical",
+   "location": "EMEA",
+   "title": "Web Developer",
+   "tech_stack": "React, TypeScript",
+   "contact_info": "https://jobicy.com/jobs/159606-web-developer"
+  },
   {
    "date_found": "2026-12-07",
    "source": "Jobicy",
@@ -1153,42 +1162,6 @@
    "title": "Senior Software Security Engineer*",
    "tech_stack": "Java, AWS",
    "contact_info": "https://www.arbeitnow.com/jobs/companies/accso-accelerated-solutions-gmbh/senior-software-security-engineer-frankfurt-am-main-375296"
-  },
-  {
-   "date_found": "2026-11-08",
-   "source": "Arbeitnow",
-   "company": "tide",
-   "location": "Berlin",
-   "title": "Senior Staff Software Engineer, Agentic Platform",
-   "tech_stack": "Java, Spring Boot, Angular, Kafka, Docker, AWS",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/tide/senior-staff-software-engineer-agentic-platform-berlin-102006"
-  },
-  {
-   "date_found": "2026-11-08",
-   "source": "Arbeitnow",
-   "company": "Researchgate",
-   "location": "Berlin",
-   "title": "Senior Frontend Engineer - React",
-   "tech_stack": "React, TypeScript",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/researchgate/senior-frontend-engineer-react-berlin-436327"
-  },
-  {
-   "date_found": "2026-11-08",
-   "source": "Jobicy",
-   "company": "infisical",
-   "location": "Brazil,  Canada,  Europe,  USA",
-   "title": "Senior Full Stack Engineer",
-   "tech_stack": "React, TypeScript, AWS",
-   "contact_info": "https://jobicy.com/jobs/159679-senior-full-stack-engineer-10"
-  },
-  {
-   "date_found": "2026-11-08",
-   "source": "Jobicy",
-   "company": "Canonical",
-   "location": "EMEA",
-   "title": "Web Developer",
-   "tech_stack": "React, TypeScript",
-   "contact_info": "https://jobicy.com/jobs/159606-web-developer"
   }
  ]
 }
