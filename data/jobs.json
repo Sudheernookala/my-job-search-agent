@@ -1,7 +1,52 @@
 {
- "generated_at": "2026-12-09T23:36:23+00:00",
+ "generated_at": "2026-12-11T01:48:02+00:00",
  "retention_days": 30,
  "jobs": [
+  {
+   "date_found": "2026-12-11",
+   "source": "Jobicy",
+   "company": "Zone &#038; Co",
+   "location": "UK",
+   "title": "Senior AI Product Engineer",
+   "tech_stack": "TypeScript, AWS",
+   "contact_info": "https://jobicy.com/jobs/168394-senior-ai-product-engineer"
+  },
+  {
+   "date_found": "2026-12-11",
+   "source": "Arbeitnow",
+   "company": "GETAWAY",
+   "location": "Berlin",
+   "title": "Tech Lead (w/m/d) Mobility Startup",
+   "tech_stack": "Java, React, AWS",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/getaway/tech-lead-mobility-startup-berlin-194837"
+  },
+  {
+   "date_found": "2026-12-11",
+   "source": "Arbeitnow",
+   "company": "Doctolib",
+   "location": "Paris",
+   "title": "Principal AI Engineer (x/f/m)",
+   "tech_stack": "Java, React, TypeScript",
+   "contact_info": "https://www.arbeitnow.fr/jobs/companies/doctolib/principal-ai-engineer-levallois-perret-298262"
+  },
+  {
+   "date_found": "2026-12-11",
+   "source": "Jobicy",
+   "company": "Dataiku",
+   "location": "France,  Germany,  Netherlands,  Spain,  UK",
+   "title": "Fullstack Software Engineer - Core",
+   "tech_stack": "Java, Angular, React, Docker, Kubernetes, AWS",
+   "contact_info": "https://jobicy.com/jobs/152707-fullstack-software-engineer-core"
+  },
+  {
+   "date_found": "2026-12-11",
+   "source": "Jobicy",
+   "company": "Consensys",
+   "location": "EMEA,  USA",
+   "title": "Engineering Manager, Rewards",
+   "tech_stack": "React, TypeScript",
+   "contact_info": "https://jobicy.com/jobs/168393-engineering-manager-rewards"
+  },
   {
    "date_found": "2026-12-09",
    "source": "Arbeitnow",
@@ -1054,96 +1099,6 @@
    "title": "Engineering Manager - Design System (x/f/m)",
    "tech_stack": "Java, React, TypeScript",
    "contact_info": "https://www.arbeitnow.com/jobs/companies/doctolib/engineering-manager-design-system-berlin-432188"
-  },
-  {
-   "date_found": "2026-11-11",
-   "source": "Arbeitnow",
-   "company": "Wetravel",
-   "location": "Amsterdam",
-   "title": "Senior Product Engineer - Booking Management",
-   "tech_stack": "Java, React, TypeScript, Kubernetes, AWS",
-   "contact_info": "https://www.arbeitnow.nl/jobs/companies/wetravel/senior-product-engineer-booking-management-amsterdam-30836"
-  },
-  {
-   "date_found": "2026-11-11",
-   "source": "Arbeitnow",
-   "company": "Hornetsecurity",
-   "location": "Hanover",
-   "title": "Senior Backend Engineer",
-   "tech_stack": "Java, Angular",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/hornetsecurity/senior-backend-engineer-hanover-220099"
-  },
-  {
-   "date_found": "2026-11-11",
-   "source": "Arbeitnow",
-   "company": "Girona Softwareentwicklung GmbH",
-   "location": "Berlin",
-   "title": "Senior Fullstack-Entwickler (m/w/d) – Hybrid PHP/Symfony & React",
-   "tech_stack": "React, Docker",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/girona-softwareentwicklung-gmbh/senior-fullstack-entwickler-hybrid-php-symfony-react-berlin-165201"
-  },
-  {
-   "date_found": "2026-11-10",
-   "source": "Jobicy",
-   "company": "Wellhub",
-   "location": "Portugal",
-   "title": "Frontend Manager Software Engineer (Hands-On) | Partners Acquisition",
-   "tech_stack": "Java, React, TypeScript, AWS",
-   "contact_info": "https://jobicy.com/jobs/160680-frontend-manager-software-engineer-hands-on-partners-acquisition"
-  },
-  {
-   "date_found": "2026-11-10",
-   "source": "Arbeitnow",
-   "company": "Univé",
-   "location": "Zwolle, Overijssel, Nederland",
-   "title": "Senior Bloomreach & Java Developer",
-   "tech_stack": "Java, React, TypeScript",
-   "contact_info": "https://www.arbeitnow.nl/jobs/companies/unive/senior-bloomreach-java-developer-zwolle-154323"
-  },
-  {
-   "date_found": "2026-11-10",
-   "source": "Jobicy",
-   "company": "PubNub",
-   "location": "Poland",
-   "title": "Senior GTM Engineer",
-   "tech_stack": "React, TypeScript",
-   "contact_info": "https://jobicy.com/jobs/161067-senior-gtm-engineer"
-  },
-  {
-   "date_found": "2026-11-10",
-   "source": "Arbeitnow",
-   "company": "Momo Medical",
-   "location": "Delft, Zuid-Holland, Netherlands",
-   "title": "Medior/Senior Full Stack Developer",
-   "tech_stack": "React, TypeScript, Docker, AWS",
-   "contact_info": "https://www.arbeitnow.nl/jobs/companies/momo-medical/medior-senior-full-stack-developer-delft-484749"
-  },
-  {
-   "date_found": "2026-11-10",
-   "source": "Arbeitnow",
-   "company": "Doctolib",
-   "location": "Paris",
-   "title": "Senior AI Engineer - Search & Recommendation - Patient Team (x/f/m)",
-   "tech_stack": "Java, React, TypeScript, AWS",
-   "contact_info": "https://www.arbeitnow.fr/jobs/companies/doctolib/senior-ai-engineer-search-recommendation-patient-team-levallois-perret-79317"
-  },
-  {
-   "date_found": "2026-11-10",
-   "source": "Arbeitnow",
-   "company": "Doctolib",
-   "location": "Paris",
-   "title": "Senior Software Engineer - Python (x/f/m)",
-   "tech_stack": "Java, React, TypeScript, Kafka, Kubernetes",
-   "contact_info": "https://www.arbeitnow.fr/jobs/companies/doctolib/senior-software-engineer-python-levallois-perret-368130"
-  },
-  {
-   "date_found": "2026-11-10",
-   "source": "Arbeitnow",
-   "company": "adjoe",
-   "location": "Hamburg",
-   "title": "Tech Director - Mobile (f/m/d)",
-   "tech_stack": "Java, React, TypeScript, Kafka, AWS",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/adjoe/tech-director-mobile-hamburg-408093"
   }
  ]
 }
