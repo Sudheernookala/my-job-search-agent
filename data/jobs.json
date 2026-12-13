@@ -1,7 +1,25 @@
 {
- "generated_at": "2026-12-13T00:23:33+00:00",
+ "generated_at": "2026-12-13T23:59:29+00:00",
  "retention_days": 30,
  "jobs": [
+  {
+   "date_found": "2026-12-13",
+   "source": "Jobicy",
+   "company": "Twilio",
+   "location": "Ireland,  Spain,  UK",
+   "title": "Presales Engineer (French speaker)",
+   "tech_stack": "Java, Angular, React",
+   "contact_info": "https://jobicy.com/jobs/168770-presales-engineer-french-speaker"
+  },
+  {
+   "date_found": "2026-12-13",
+   "source": "Jobicy",
+   "company": "Twilio",
+   "location": "Ireland,  UK",
+   "title": "Presales Engineer",
+   "tech_stack": "Java, React",
+   "contact_info": "https://jobicy.com/jobs/168765-presales-engineer-4"
+  },
   {
    "date_found": "2026-12-13",
    "source": "Jobicy",
@@ -22,12 +40,30 @@
   },
   {
    "date_found": "2026-12-13",
+   "source": "Jobicy",
+   "company": "Pleo",
+   "location": "Denmark,  Netherlands,  Portugal,  Spain,  UK",
+   "title": "Senior Staff Engineer - Business Spend",
+   "tech_stack": "Java, Spring Boot, React, TypeScript, Kafka, Kubernetes, AWS",
+   "contact_info": "https://jobicy.com/jobs/168774-senior-staff-engineer-business-spend"
+  },
+  {
+   "date_found": "2026-12-13",
    "source": "Arbeitnow",
    "company": "Nebius",
    "location": "Amsterdam",
    "title": "Senior Software Engineer (Repository team)",
    "tech_stack": "Java",
    "contact_info": "https://www.arbeitnow.nl/jobs/companies/nebius/senior-software-engineer-repository-team-amsterdam-12394"
+  },
+  {
+   "date_found": "2026-12-13",
+   "source": "Arbeitnow",
+   "company": "MRP My Recruitment Partners Ltd.",
+   "location": "Berlin, Brandenburg, Germany",
+   "title": "Senior Fullstack-Entwickler (m/w/d) – PHP/Symfony & React – Berlin",
+   "tech_stack": "React, Docker",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/mrp-my-recruitment-partners-ltd/senior-fullstack-entwickler-php-symfony-react-berlin-35070"
   },
   {
    "date_found": "2026-12-13",
@@ -64,6 +100,15 @@
    "title": "Senior Frontend Engineer (Vue.js)",
    "tech_stack": "TypeScript",
    "contact_info": "https://www.arbeitnow.nl/jobs/companies/dyflexis/senior-frontend-engineer-vuejs-the-hague-373764"
+  },
+  {
+   "date_found": "2026-12-13",
+   "source": "Arbeitnow",
+   "company": "Decathlontechnology",
+   "location": "Nantes, Loire-Atlantique",
+   "title": "[Nantes] - Senior software engineer (f/m/d)",
+   "tech_stack": "React, TypeScript, Docker, Kubernetes",
+   "contact_info": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/nantes-senior-software-engineer-nantes-loire-atlantique-99887"
   },
   {
    "date_found": "2026-12-13",
