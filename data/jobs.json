@@ -1,7 +1,79 @@
 {
- "generated_at": "2026-12-12T01:45:27+00:00",
+ "generated_at": "2026-12-13T00:23:33+00:00",
  "retention_days": 30,
  "jobs": [
+  {
+   "date_found": "2026-12-13",
+   "source": "Jobicy",
+   "company": "Reedsy",
+   "location": "Europe",
+   "title": "Senior Frontend Engineer - Remote Europe",
+   "tech_stack": "TypeScript",
+   "contact_info": "https://jobicy.com/jobs/161371-senior-frontend-engineer-remote-europe"
+  },
+  {
+   "date_found": "2026-12-13",
+   "source": "Arbeitnow",
+   "company": "Priva",
+   "location": "De Lier, Zuid-Holland, Netherlands",
+   "title": "Senior Front-End Developer",
+   "tech_stack": "Angular, TypeScript",
+   "contact_info": "https://www.arbeitnow.nl/jobs/companies/priva/senior-front-end-developer-de-lier-276580"
+  },
+  {
+   "date_found": "2026-12-13",
+   "source": "Arbeitnow",
+   "company": "Nebius",
+   "location": "Amsterdam",
+   "title": "Senior Software Engineer (Repository team)",
+   "tech_stack": "Java",
+   "contact_info": "https://www.arbeitnow.nl/jobs/companies/nebius/senior-software-engineer-repository-team-amsterdam-12394"
+  },
+  {
+   "date_found": "2026-12-13",
+   "source": "Arbeitnow",
+   "company": "mirakllabs",
+   "location": "Bordeaux",
+   "title": "Software Engineer Java - Freelance",
+   "tech_stack": "Java, Spring Boot, React, Kafka, Docker, Kubernetes, AWS",
+   "contact_info": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/software-engineer-java-freelance-bordeaux-74485"
+  },
+  {
+   "date_found": "2026-12-13",
+   "source": "Arbeitnow",
+   "company": "mirakllabs",
+   "location": "Paris",
+   "title": "Senior Software Engineer Java",
+   "tech_stack": "Java, Spring Boot, React, Kafka, Docker, Kubernetes, AWS",
+   "contact_info": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/senior-software-engineer-java-paris-227294"
+  },
+  {
+   "date_found": "2026-12-13",
+   "source": "Jobicy",
+   "company": "ecosio",
+   "location": "Austria,  Croatia,  Germany,  Hungary,  Italy,  Portugal,  Spain,  UK",
+   "title": "Full Stack Developer - Java & React (f/m/d)",
+   "tech_stack": "Java, Spring Boot, Angular, React, TypeScript, Kubernetes, AWS",
+   "contact_info": "https://jobicy.com/jobs/168632-full-stack-developer-java-react-f-m-d-4"
+  },
+  {
+   "date_found": "2026-12-13",
+   "source": "Arbeitnow",
+   "company": "Dyflexis",
+   "location": "The Hague, Zuid-Holland, Netherlands",
+   "title": "Senior Frontend Engineer (Vue.js)",
+   "tech_stack": "TypeScript",
+   "contact_info": "https://www.arbeitnow.nl/jobs/companies/dyflexis/senior-frontend-engineer-vuejs-the-hague-373764"
+  },
+  {
+   "date_found": "2026-12-13",
+   "source": "Arbeitnow",
+   "company": "Andercore",
+   "location": "Berlin",
+   "title": "Staff Engineer",
+   "tech_stack": "Java, Spring Boot, React, TypeScript, AWS",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/andercore/staff-engineer-berlin-499191"
+  },
   {
    "date_found": "2026-12-12",
    "source": "Jobicy",
@@ -1045,24 +1117,6 @@
    "title": "Senior Software Engineer (Java/SpringBoot) (m/f/x)",
    "tech_stack": "Java, Angular, React, TypeScript, AWS",
    "contact_info": "https://www.arbeitnow.com/jobs/companies/atolls/senior-software-engineer-java-springboot-berlin-360380"
-  },
-  {
-   "date_found": "2026-11-13",
-   "source": "Arbeitnow",
-   "company": "Solactive AG",
-   "location": "Berlin",
-   "title": "Staff Software Engineer (m/f/d)",
-   "tech_stack": "Java, React, TypeScript, Kubernetes",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/solactive-ag/staff-software-engineer-berlin-140256"
-  },
-  {
-   "date_found": "2026-11-13",
-   "source": "Jobicy",
-   "company": "ecosio",
-   "location": "Austria,  Croatia,  Germany,  Hungary,  Italy,  Portugal,  Spain,  UK",
-   "title": "DevOps Engineer (m/f/d)",
-   "tech_stack": "Java, Spring Boot, React, Kubernetes, AWS",
-   "contact_info": "https://jobicy.com/jobs/161743-devops-engineer-m-f-d"
   }
  ]
 }
