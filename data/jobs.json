@@ -1,7 +1,52 @@
 {
- "generated_at": "2026-12-13T23:59:29+00:00",
+ "generated_at": "2026-12-15T05:27:36+00:00",
  "retention_days": 30,
  "jobs": [
+  {
+   "date_found": "2026-12-15",
+   "source": "Arbeitnow",
+   "company": "Workmotion",
+   "location": "Germany",
+   "title": "Engineering Manager, Enterprise Delivery",
+   "tech_stack": "Java, Spring Boot, React, TypeScript, Docker, AWS",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/workmotion/remote-engineering-manager-enterprise-delivery-germany-48833"
+  },
+  {
+   "date_found": "2026-12-15",
+   "source": "Jobicy",
+   "company": "Wayflyer",
+   "location": "Europe",
+   "title": "Frontend Software Engineer",
+   "tech_stack": "React, TypeScript",
+   "contact_info": "https://jobicy.com/jobs/161933-frontend-software-engineer"
+  },
+  {
+   "date_found": "2026-12-15",
+   "source": "Arbeitnow",
+   "company": "Reimagine",
+   "location": "München",
+   "title": "Full-Stack Engineer",
+   "tech_stack": "Java",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/reimagine/full-stack-engineer-munchen-176108"
+  },
+  {
+   "date_found": "2026-12-15",
+   "source": "Arbeitnow",
+   "company": "Hades",
+   "location": "Munich",
+   "title": "Senior Fullstack Software Engineer (m/w/d)",
+   "tech_stack": "Java, React, TypeScript, Kafka, Kubernetes",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/hades/senior-fullstack-software-engineer-munich-316622"
+  },
+  {
+   "date_found": "2026-12-15",
+   "source": "Arbeitnow",
+   "company": "databricks",
+   "location": "London",
+   "title": "Forward Deployed Engineer",
+   "tech_stack": "Java, TypeScript",
+   "contact_info": "https://www.arbeitnow.co.uk/jobs/companies/databricks/forward-deployed-engineer-london-469925"
+  },
   {
    "date_found": "2026-12-13",
    "source": "Jobicy",
@@ -1090,78 +1135,6 @@
    "title": "Staff Product Design Engineer — Data",
    "tech_stack": "React, TypeScript",
    "contact_info": "https://jobicy.com/jobs/162577-staff-product-design-engineer-data"
-  },
-  {
-   "date_found": "2026-11-15",
-   "source": "Arbeitnow",
-   "company": "Finom",
-   "location": "Berlin",
-   "title": "Engineering Manager",
-   "tech_stack": "Java, React, Kafka, Kubernetes",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/finom/engineering-manager-berlin-258285"
-  },
-  {
-   "date_found": "2026-11-15",
-   "source": "Arbeitnow",
-   "company": "engelhart",
-   "location": "Berlin",
-   "title": "Software Engineer, Data",
-   "tech_stack": "React, TypeScript, Kafka, Docker, AWS",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/engelhart/software-engineer-data-berlin-351586"
-  },
-  {
-   "date_found": "2026-11-14",
-   "source": "Jobicy",
-   "company": "Wayflyer",
-   "location": "Europe",
-   "title": "Frontend Software Engineer",
-   "tech_stack": "React, TypeScript",
-   "contact_info": "https://jobicy.com/jobs/161933-frontend-software-engineer"
-  },
-  {
-   "date_found": "2026-11-14",
-   "source": "Arbeitnow",
-   "company": "vitaservices GmbH & Co. KG",
-   "location": "Berlin",
-   "title": "AI-Native Software Engineer (m/w/d)",
-   "tech_stack": "Java, Spring Boot, Angular, Kubernetes",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/vitaservices-gmbh-co-kg/ai-native-software-engineer-berlin-186419"
-  },
-  {
-   "date_found": "2026-11-14",
-   "source": "Arbeitnow",
-   "company": "Spread Group",
-   "location": "Leipzig, Sachsen, Germany",
-   "title": "Fullstack Engineer (f/m/d)",
-   "tech_stack": "Java, React, TypeScript",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/spread-group/fullstack-engineer-leipzig-367682"
-  },
-  {
-   "date_found": "2026-11-14",
-   "source": "Arbeitnow",
-   "company": "shifttechnology",
-   "location": "EU Remote",
-   "title": "QA Engineer Intern (6 months)",
-   "tech_stack": "React, TypeScript, Docker, Kubernetes",
-   "contact_info": "https://www.arbeitnow.fr/jobs/companies/shifttechnology/qa-engineer-intern-6-months-333718"
-  },
-  {
-   "date_found": "2026-11-14",
-   "source": "Arbeitnow",
-   "company": "Doctolib",
-   "location": "Berlin",
-   "title": "Senior Backend Engineer - Java/Kotlin (x/f/m)",
-   "tech_stack": "Java, React, TypeScript, Kafka",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/doctolib/senior-backend-engineer-java-kotlin-berlin-325851"
-  },
-  {
-   "date_found": "2026-11-14",
-   "source": "Arbeitnow",
-   "company": "Atolls",
-   "location": "Berlin, Germany",
-   "title": "Senior Software Engineer (Java/SpringBoot) (m/f/x)",
-   "tech_stack": "Java, Angular, React, TypeScript, AWS",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/atolls/senior-software-engineer-java-springboot-berlin-360380"
   }
  ]
 }
