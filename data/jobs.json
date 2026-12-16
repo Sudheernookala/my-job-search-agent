@@ -1,7 +1,34 @@
 {
- "generated_at": "2026-12-15T05:27:36+00:00",
+ "generated_at": "2026-12-16T03:51:06+00:00",
  "retention_days": 30,
  "jobs": [
+  {
+   "date_found": "2026-12-16",
+   "source": "Arbeitnow",
+   "company": "MRP My Recruitment Partners Ltd.",
+   "location": "Berlin, Brandenburg, Germany",
+   "title": "Senior Software-Entwickler (m/w/d) – PHP/Symfony & React – Berlin - Hybrid",
+   "tech_stack": "React, Docker",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/mrp-my-recruitment-partners-ltd/senior-software-entwickler-php-symfony-react-berlin-hybrid-312444"
+  },
+  {
+   "date_found": "2026-12-16",
+   "source": "Arbeitnow",
+   "company": "Global Side GmbH",
+   "location": "Munich",
+   "title": "TechLead (all Genders)",
+   "tech_stack": "Java, Spring Boot, Angular, React, Kafka, Docker, Kubernetes, AWS",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/global-side-gmbh/techlead-all-genders-munich-345924"
+  },
+  {
+   "date_found": "2026-12-16",
+   "source": "Arbeitnow",
+   "company": "Decathlontechnology",
+   "location": "Lille, Upline, Nord",
+   "title": "Support Engineer - Supply and Material Planning  (f/m/d)",
+   "tech_stack": "Java, Kafka",
+   "contact_info": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/support-engineer-supply-and-material-planning-lille-upline-nord-4753"
+  },
   {
    "date_found": "2026-12-15",
    "source": "Arbeitnow",
@@ -1117,24 +1144,6 @@
    "title": "Senior Site Reliability Engineer (DevTools)",
    "tech_stack": "Java",
    "contact_info": "https://www.arbeitnow.com/jobs/companies/nebius/senior-site-reliability-engineer-devtools-367079"
-  },
-  {
-   "date_found": "2026-11-16",
-   "source": "Arbeitnow",
-   "company": "Girona Softwareentwicklung GmbH",
-   "location": "Berlin",
-   "title": "Senior Fullstack-Entwickler (m/w/d) – PHP/Symfony & React",
-   "tech_stack": "React, Docker",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/girona-softwareentwicklung-gmbh/senior-fullstack-entwickler-php-symfony-react-berlin-138029"
-  },
-  {
-   "date_found": "2026-11-16",
-   "source": "Jobicy",
-   "company": "Fever",
-   "location": "Spain",
-   "title": "Staff Product Design Engineer — Data",
-   "tech_stack": "React, TypeScript",
-   "contact_info": "https://jobicy.com/jobs/162577-staff-product-design-engineer-data"
   }
  ]
 }
