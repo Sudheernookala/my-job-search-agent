@@ -1,7 +1,16 @@
 {
- "generated_at": "2026-12-16T03:51:06+00:00",
+ "generated_at": "2026-12-16T19:03:11+00:00",
  "retention_days": 30,
  "jobs": [
+  {
+   "date_found": "2026-12-16",
+   "source": "Arbeitnow",
+   "company": "Pluxbox BV",
+   "location": "Hilversum",
+   "title": "Web developer intern",
+   "tech_stack": "React, TypeScript",
+   "contact_info": "https://www.arbeitnow.nl/jobs/companies/pluxbox-bv/web-developer-intern-hilversum-438175"
+  },
   {
    "date_found": "2026-12-16",
    "source": "Arbeitnow",
@@ -19,6 +28,24 @@
    "title": "TechLead (all Genders)",
    "tech_stack": "Java, Spring Boot, Angular, React, Kafka, Docker, Kubernetes, AWS",
    "contact_info": "https://www.arbeitnow.com/jobs/companies/global-side-gmbh/techlead-all-genders-munich-345924"
+  },
+  {
+   "date_found": "2026-12-16",
+   "source": "Arbeitnow",
+   "company": "Enpal",
+   "location": "Berlin",
+   "title": "Venture Engineering Intern (f/m/x)",
+   "tech_stack": "React, TypeScript",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/enpal/venture-engineering-intern-berlin-51389"
+  },
+  {
+   "date_found": "2026-12-16",
+   "source": "Jobicy",
+   "company": "Elevenlabs",
+   "location": "Bulgaria,  Czechia,  Denmark,  Germany,  Hungary,  Ireland,  Sweden,  Switzerland,  UAE,  UK",
+   "title": "Full-Stack Engineer (Frontend Leaning) - ElevenAI",
+   "tech_stack": "TypeScript",
+   "contact_info": "https://jobicy.com/jobs/169475-full-stack-engineer-frontend-leaning-elevenai"
   },
   {
    "date_found": "2026-12-16",
