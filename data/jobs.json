@@ -1,7 +1,43 @@
 {
- "generated_at": "2026-12-16T19:03:11+00:00",
+ "generated_at": "2026-12-17T15:16:05+00:00",
  "retention_days": 30,
  "jobs": [
+  {
+   "date_found": "2026-12-17",
+   "source": "Arbeitnow",
+   "company": "ZAUBAR",
+   "location": "Berlin",
+   "title": "Senior Full-Stack Engineer (AI-Native) (m/f/d)",
+   "tech_stack": "React, TypeScript, Docker, AWS",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/zaubar/senior-full-stack-engineer-ai-native-berlin-141111"
+  },
+  {
+   "date_found": "2026-12-17",
+   "source": "Arbeitnow",
+   "company": "Staffbase",
+   "location": "EU Remote",
+   "title": "Senior Forward Deployed Engineer - Global Markets",
+   "tech_stack": "Java, React, TypeScript",
+   "contact_info": "https://www.arbeitnow.co.uk/jobs/companies/staffbase/senior-forward-deployed-engineer-global-markets-347747"
+  },
+  {
+   "date_found": "2026-12-17",
+   "source": "Jobicy",
+   "company": "Fever",
+   "location": "Spain",
+   "title": "Staff Product Design Engineer — Data",
+   "tech_stack": "React, TypeScript",
+   "contact_info": "https://jobicy.com/jobs/162577-staff-product-design-engineer-data"
+  },
+  {
+   "date_found": "2026-12-17",
+   "source": "Arbeitnow",
+   "company": "Constructor",
+   "location": "Remote",
+   "title": "Senior TypeScript Engineer: Customer Data Integrations",
+   "tech_stack": "React, TypeScript, AWS",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/constructor/senior-typescript-engineer-customer-data-integrations-munich-109038"
+  },
   {
    "date_found": "2026-12-16",
    "source": "Arbeitnow",
@@ -1144,33 +1180,6 @@
    "title": "Staff Software Engineer - Python, Java / Spring or Go",
    "tech_stack": "Java, Angular, React, TypeScript, Kafka, Docker, Kubernetes, AWS",
    "contact_info": "https://jobicy.com/jobs/155731-staff-software-engineer-python-java-spring-or-go"
-  },
-  {
-   "date_found": "2026-11-17",
-   "source": "Arbeitnow",
-   "company": "virtual7 GmbH",
-   "location": "Hamburg, Hamburg, Deutschland",
-   "title": "Senior Java Fullstack Developer (m/w/d)",
-   "tech_stack": "Java, React, TypeScript, Docker, Kubernetes",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-257458"
-  },
-  {
-   "date_found": "2026-11-17",
-   "source": "Arbeitnow",
-   "company": "virtual7 GmbH",
-   "location": "Hamburg, Hamburg, Deutschland",
-   "title": "(Senior) Java Fullstack Developer (m/w/d)",
-   "tech_stack": "Java, React",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-447454"
-  },
-  {
-   "date_found": "2026-11-17",
-   "source": "Arbeitnow",
-   "company": "Nebius",
-   "location": "EU Remote",
-   "title": "Senior Site Reliability Engineer (DevTools)",
-   "tech_stack": "Java",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/nebius/senior-site-reliability-engineer-devtools-367079"
   }
  ]
 }
