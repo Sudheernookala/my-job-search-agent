@@ -1,7 +1,43 @@
 {
- "generated_at": "2026-12-17T15:16:05+00:00",
+ "generated_at": "2026-12-18T15:11:28+00:00",
  "retention_days": 30,
  "jobs": [
+  {
+   "date_found": "2026-12-18",
+   "source": "Jobicy",
+   "company": "Ping Identity",
+   "location": "UK",
+   "title": "Senior Technical Account Manager",
+   "tech_stack": "Java",
+   "contact_info": "https://jobicy.com/jobs/169727-senior-technical-account-manager-6"
+  },
+  {
+   "date_found": "2026-12-18",
+   "source": "Arbeitnow",
+   "company": "Malt",
+   "location": "Paris",
+   "title": "Senior Engineering Manager - Platform",
+   "tech_stack": "Java",
+   "contact_info": "https://www.arbeitnow.fr/jobs/companies/malt/senior-engineering-manager-platform-paris-447852"
+  },
+  {
+   "date_found": "2026-12-18",
+   "source": "Jobicy",
+   "company": "Logz.io",
+   "location": "Poland",
+   "title": "Senior Backend Engineer: Product Application Team",
+   "tech_stack": "Java, React, TypeScript, Kafka, Docker, Kubernetes, AWS",
+   "contact_info": "https://jobicy.com/jobs/169669-senior-backend-engineer-product-application-team"
+  },
+  {
+   "date_found": "2026-12-18",
+   "source": "Arbeitnow",
+   "company": "bunch",
+   "location": "Berlin",
+   "title": "Engineering Manager (f/m/d)",
+   "tech_stack": "Spring Boot, React, TypeScript, Kubernetes, AWS",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/bunch/engineering-manager-berlin-231188"
+  },
   {
    "date_found": "2026-12-17",
    "source": "Arbeitnow",
@@ -1144,42 +1180,6 @@
    "title": "AI Engineer Intern (x/f/m) - Paris",
    "tech_stack": "Java, React, TypeScript",
    "contact_info": "https://www.arbeitnow.fr/jobs/companies/doctolib/ai-engineer-intern-paris-levallois-perret-228534"
-  },
-  {
-   "date_found": "2026-11-18",
-   "source": "Arbeitnow",
-   "company": "Swisscom",
-   "location": "Rotterdam, Zuid-Holland, Netherlands",
-   "title": "Fullstack DevOps Engineer (Trust and Identity)",
-   "tech_stack": "Java, Spring Boot, Angular, React, TypeScript, Docker, Kubernetes, AWS",
-   "contact_info": "https://www.arbeitnow.nl/jobs/companies/swisscom/fullstack-devops-engineer-trust-and-identity-rotterdam-10345"
-  },
-  {
-   "date_found": "2026-11-18",
-   "source": "Arbeitnow",
-   "company": "Rockstardevelopers GmbH",
-   "location": "Stuttgart",
-   "title": "Senior Fullstack Developer Angular / Kotlin – Spring Boot, AWS (m/w/d)",
-   "tech_stack": "Spring Boot, Angular, TypeScript, AWS",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/senior-fullstack-developer-angular-kotlin-spring-boot-aws-stuttgart-368767"
-  },
-  {
-   "date_found": "2026-11-18",
-   "source": "Arbeitnow",
-   "company": "databricks",
-   "location": "Zürich",
-   "title": "Sr. Forward Deployed Engineer - FDE (Fullstack)",
-   "tech_stack": "TypeScript, AWS",
-   "contact_info": "https://www.arbeitnow.ch/jobs/companies/databricks/sr-forward-deployed-engineer-fde-fullstack-zurich-425880"
-  },
-  {
-   "date_found": "2026-11-18",
-   "source": "Jobicy",
-   "company": "Bloomreach",
-   "location": "Europe",
-   "title": "Staff Software Engineer - Python, Java / Spring or Go",
-   "tech_stack": "Java, Angular, React, TypeScript, Kafka, Docker, Kubernetes, AWS",
-   "contact_info": "https://jobicy.com/jobs/155731-staff-software-engineer-python-java-spring-or-go"
   }
  ]
 }
