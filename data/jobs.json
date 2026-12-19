@@ -1,7 +1,34 @@
 {
- "generated_at": "2026-12-18T15:11:28+00:00",
+ "generated_at": "2026-12-19T14:27:01+00:00",
  "retention_days": 30,
  "jobs": [
+  {
+   "date_found": "2026-12-19",
+   "source": "Arbeitnow",
+   "company": "Tebi",
+   "location": "Amsterdam",
+   "title": "Senior Backend Engineer",
+   "tech_stack": "Java, Kafka, Docker",
+   "contact_info": "https://www.arbeitnow.nl/jobs/companies/tebi/senior-backend-engineer-amsterdam-288702"
+  },
+  {
+   "date_found": "2026-12-19",
+   "source": "Arbeitnow",
+   "company": "Steuerbot",
+   "location": "Stuttgart (Fellbach)",
+   "title": "Senior Fullstack-Entwickler:in [TypeScript, React, React-Native] (w/m/d)",
+   "tech_stack": "Java, React, TypeScript",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/steuerbot/senior-fullstack-entwicklerin-typescript-react-react-native-fellbach-164414"
+  },
+  {
+   "date_found": "2026-12-19",
+   "source": "Arbeitnow",
+   "company": "Lemlist",
+   "location": "Paris",
+   "title": "Staff Engineer - Fullstack JS/TS",
+   "tech_stack": "React, TypeScript",
+   "contact_info": "https://www.arbeitnow.fr/jobs/companies/lemlist/staff-engineer-fullstack-js-ts-paris-259614"
+  },
   {
    "date_found": "2026-12-18",
    "source": "Jobicy",
@@ -1126,60 +1153,6 @@
    "title": "Forward Deployed Engineer",
    "tech_stack": "Java, React, TypeScript, Docker, Kubernetes, AWS",
    "contact_info": "https://www.arbeitnow.com/jobs/companies/banyansoftware/forward-deployed-engineer-104281"
-  },
-  {
-   "date_found": "2026-11-19",
-   "source": "Arbeitnow",
-   "company": "mirakllabs",
-   "location": "Paris",
-   "title": "Junior Software Engineer Java",
-   "tech_stack": "Java, Spring Boot, React, Kafka, Docker, Kubernetes, AWS",
-   "contact_info": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/junior-software-engineer-java-paris-407602"
-  },
-  {
-   "date_found": "2026-11-19",
-   "source": "Arbeitnow",
-   "company": "Lemlist",
-   "location": "Paris",
-   "title": "Technical Lead - Fullstack JS/TS",
-   "tech_stack": "React, TypeScript",
-   "contact_info": "https://www.arbeitnow.fr/jobs/companies/lemlist/technical-lead-fullstack-js-ts-paris-34050"
-  },
-  {
-   "date_found": "2026-11-19",
-   "source": "Arbeitnow",
-   "company": "DPG Media",
-   "location": "Hilversum, Noord-Holland, Nederland",
-   "title": "SEO Content Specialist",
-   "tech_stack": "Java, Spring Boot",
-   "contact_info": "https://www.arbeitnow.nl/jobs/companies/dpg-media/seo-content-specialist-hilversum-241614"
-  },
-  {
-   "date_found": "2026-11-19",
-   "source": "Arbeitnow",
-   "company": "DPG Media",
-   "location": "Hilversum, Noord-Holland, Nederland",
-   "title": "Senior Fullstack Developer",
-   "tech_stack": "Angular, TypeScript",
-   "contact_info": "https://www.arbeitnow.nl/jobs/companies/dpg-media/senior-fullstack-developer-hilversum-272619"
-  },
-  {
-   "date_found": "2026-11-19",
-   "source": "Arbeitnow",
-   "company": "Doctolib",
-   "location": "Nantes",
-   "title": "AI Engineer Intern (x/f/m) - Nantes",
-   "tech_stack": "Java, React, TypeScript",
-   "contact_info": "https://www.arbeitnow.fr/jobs/companies/doctolib/ai-engineer-intern-nantes-31566"
-  },
-  {
-   "date_found": "2026-11-19",
-   "source": "Arbeitnow",
-   "company": "Doctolib",
-   "location": "Paris",
-   "title": "AI Engineer Intern (x/f/m) - Paris",
-   "tech_stack": "Java, React, TypeScript",
-   "contact_info": "https://www.arbeitnow.fr/jobs/companies/doctolib/ai-engineer-intern-paris-levallois-perret-228534"
   }
  ]
 }
