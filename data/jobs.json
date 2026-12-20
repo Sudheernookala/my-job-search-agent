@@ -1,7 +1,16 @@
 {
- "generated_at": "2026-12-19T14:27:01+00:00",
+ "generated_at": "2026-12-20T14:43:01+00:00",
  "retention_days": 30,
  "jobs": [
+  {
+   "date_found": "2026-12-20",
+   "source": "Arbeitnow",
+   "company": "Superhuman",
+   "location": "Hub - Berlin",
+   "title": "Software Engineer, Intern, Summer 2027",
+   "tech_stack": "Java, TypeScript",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/superhuman/software-engineer-intern-summer-2027-berlin-147138"
+  },
   {
    "date_found": "2026-12-19",
    "source": "Arbeitnow",
@@ -1099,60 +1108,6 @@
    "title": "Staff Software Engineer, Operational Excellence",
    "tech_stack": "Java, React, Kubernetes, AWS",
    "contact_info": "https://www.arbeitnow.com/jobs/companies/getyourguide/staff-software-engineer-operational-excellence-berlin-235388"
-  },
-  {
-   "date_found": "2026-11-20",
-   "source": "Arbeitnow",
-   "company": "TecFox GmbH",
-   "location": "Berlin",
-   "title": "Senior Frontend-Softwareentwickler (m/w/d)",
-   "tech_stack": "Java, Spring Boot, Angular, React, TypeScript",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/tecfox-gmbh/senior-frontend-softwareentwickler-berlin-369838"
-  },
-  {
-   "date_found": "2026-11-20",
-   "source": "Arbeitnow",
-   "company": "TecFox GmbH",
-   "location": "Berlin",
-   "title": "Senior Fullstack-Softwareentwickler (m/w/d)",
-   "tech_stack": "Java, Spring Boot, Angular, React, Kafka, Docker, Kubernetes, AWS",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/tecfox-gmbh/senior-fullstack-softwareentwickler-berlin-416666"
-  },
-  {
-   "date_found": "2026-11-20",
-   "source": "Arbeitnow",
-   "company": "Plentific",
-   "location": "London Office",
-   "title": "Senior Frontend Engineer",
-   "tech_stack": "React, TypeScript",
-   "contact_info": "https://www.arbeitnow.co.uk/jobs/companies/plentific/senior-frontend-engineer-london-90110"
-  },
-  {
-   "date_found": "2026-11-20",
-   "source": "Arbeitnow",
-   "company": "Firstlead GmbH",
-   "location": "Berlin",
-   "title": "CTO (m/w/d) – Tech-Lead mit strategischem Weitblick & Hands-on-Mentalität",
-   "tech_stack": "Angular, Docker, Kubernetes",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/firstlead-gmbh/cto-tech-lead-mit-strategischem-weitblick-hands-on-mentalitat-berlin-407175"
-  },
-  {
-   "date_found": "2026-11-20",
-   "source": "Arbeitnow",
-   "company": "Catawiki",
-   "location": "Amsterdam",
-   "title": "Frontend Engineer",
-   "tech_stack": "TypeScript",
-   "contact_info": "https://www.arbeitnow.nl/jobs/companies/catawiki/frontend-engineer-amsterdam-14154"
-  },
-  {
-   "date_found": "2026-11-20",
-   "source": "Arbeitnow",
-   "company": "Banyansoftware",
-   "location": "EU Remote",
-   "title": "Forward Deployed Engineer",
-   "tech_stack": "Java, React, TypeScript, Docker, Kubernetes, AWS",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/banyansoftware/forward-deployed-engineer-104281"
   }
  ]
 }
