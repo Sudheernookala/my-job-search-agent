@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T18:04:46+00:00",
+ "generated_at": "2026-12-22T16:01:49+00:00",
  "retention_days": 30,
  "jobs": [
   {
@@ -1063,33 +1063,6 @@
    "title": "Confirmed Backend Engineer - Booking Squad",
    "tech_stack": "Java, Spring Boot, Docker, Kubernetes",
    "contact_info": "https://www.arbeitnow.fr/jobs/companies/blablacar/confirmed-backend-engineer-booking-squad-paris-france-442318"
-  },
-  {
-   "date_found": "2026-11-22",
-   "source": "Arbeitnow",
-   "company": "virtual7 GmbH",
-   "location": "Hamburg, Hamburg, Deutschland",
-   "title": "Senior Java Fullstack Developer (m/w/d)",
-   "tech_stack": "Java, React, TypeScript, Docker, Kubernetes",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-347741"
-  },
-  {
-   "date_found": "2026-11-22",
-   "source": "Arbeitnow",
-   "company": "virtual7 GmbH",
-   "location": "Hamburg, Hamburg, Deutschland",
-   "title": "(Senior) Java Fullstack Developer (m/w/d)",
-   "tech_stack": "Java, React",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-293678"
-  },
-  {
-   "date_found": "2026-11-22",
-   "source": "Arbeitnow",
-   "company": "Boardwise GmbH",
-   "location": "Berlin",
-   "title": "Senior Full Stack Engineer (F# / ASP.NET Core / ReactJS) – Remote (Europe) (f/m/d)",
-   "tech_stack": "React, TypeScript",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/boardwise-gmbh/senior-full-stack-engineer-f-aspnet-core-reactjs-remote-europe-berlin-73400"
   }
  ]
 }
