@@ -1,7 +1,52 @@
 {
- "generated_at": "2026-12-22T16:01:49+00:00",
+ "generated_at": "2026-12-23T15:55:24+00:00",
  "retention_days": 30,
  "jobs": [
+  {
+   "date_found": "2026-12-23",
+   "source": "Arbeitnow",
+   "company": "Whitevision B.V.",
+   "location": "Breda, Noord-Brabant, Nederland",
+   "title": "Senior Implementatie Consultant SaaS, €4.250 – €6.000 | Breda",
+   "tech_stack": "Java, Spring Boot",
+   "contact_info": "https://www.arbeitnow.nl/jobs/companies/whitevision-bv/senior-implementatie-consultant-saas-eur4250-eur6000-breda-158509"
+  },
+  {
+   "date_found": "2026-12-23",
+   "source": "Arbeitnow",
+   "company": "Whitevision B.V.",
+   "location": "Breda, Zuid-Holland, Nederland",
+   "title": "Senior Implementatie Consultant SaaS, €4.250 – €6.000 | Zoetermeer",
+   "tech_stack": "Java, Spring Boot",
+   "contact_info": "https://www.arbeitnow.nl/jobs/companies/whitevision-bv/senior-implementatie-consultant-saas-eur4250-eur6000-zoetermeer-breda-22370"
+  },
+  {
+   "date_found": "2026-12-23",
+   "source": "Arbeitnow",
+   "company": "virtual7 GmbH",
+   "location": "Hamburg, Hamburg, Deutschland",
+   "title": "Senior Java Fullstack Developer (m/w/d)",
+   "tech_stack": "Java, React, TypeScript, Docker, Kubernetes",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-318001"
+  },
+  {
+   "date_found": "2026-12-23",
+   "source": "Arbeitnow",
+   "company": "virtual7 GmbH",
+   "location": "Hamburg, Hamburg, Deutschland",
+   "title": "(Senior) Java Fullstack Developer (m/w/d)",
+   "tech_stack": "Java, React",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-440165"
+  },
+  {
+   "date_found": "2026-12-23",
+   "source": "Arbeitnow",
+   "company": "Hilobyaktiia",
+   "location": "France",
+   "title": "Senior Mobile Engineer iOS & Android (m/f/d)",
+   "tech_stack": "Java, Spring Boot, React, TypeScript, AWS",
+   "contact_info": "https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-senior-mobile-engineer-ios-android-france-320238"
+  },
   {
    "date_found": "2026-12-21",
    "source": "Arbeitnow",
@@ -1018,51 +1063,6 @@
    "title": "Sr. Full-Stack Software Engineer - Feed & Workflow Intelligence (EDI)",
    "tech_stack": "Java, React, AWS",
    "contact_info": "https://www.arbeitnow.co.uk/jobs/companies/addepar1/sr-full-stack-software-engineer-feed-workflow-intelligence-edi-edinburgh-480970"
-  },
-  {
-   "date_found": "2026-11-23",
-   "source": "Arbeitnow",
-   "company": "Würth Cloud Services GmbH",
-   "location": "Berlin",
-   "title": "Full-Stack Developer (m/f/d)",
-   "tech_stack": "React, TypeScript, Docker, AWS",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/wurth-cloud-services-gmbh/full-stack-developer-berlin-134377"
-  },
-  {
-   "date_found": "2026-11-23",
-   "source": "Arbeitnow",
-   "company": "virtual7 GmbH",
-   "location": "Karlsruhe",
-   "title": "Senior Java Developer im GKV Umfeld (m/w/d)",
-   "tech_stack": "Java, Spring Boot, Angular, React, TypeScript, Kafka, Docker, Kubernetes",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-developer-im-gkv-umfeld-karlsruhe-295199"
-  },
-  {
-   "date_found": "2026-11-23",
-   "source": "Arbeitnow",
-   "company": "isento GmbH",
-   "location": "Nuremberg",
-   "title": "Senior Software Developer – Fullstack Java & Angular (m/w/d)",
-   "tech_stack": "Java, Spring Boot, Angular",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/isento-gmbh/senior-software-developer-fullstack-java-angular-nuremberg-421383"
-  },
-  {
-   "date_found": "2026-11-23",
-   "source": "Arbeitnow",
-   "company": "Gridty",
-   "location": "Cologne",
-   "title": "(Lead-) Software Engineer / Energie-Startup (m/w/d)",
-   "tech_stack": "React, TypeScript, Docker",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/gridty/lead-software-engineer-energie-startup-cologne-30264"
-  },
-  {
-   "date_found": "2026-11-23",
-   "source": "Arbeitnow",
-   "company": "Blablacar",
-   "location": "Paris, France",
-   "title": "Confirmed Backend Engineer - Booking Squad",
-   "tech_stack": "Java, Spring Boot, Docker, Kubernetes",
-   "contact_info": "https://www.arbeitnow.fr/jobs/companies/blablacar/confirmed-backend-engineer-booking-squad-paris-france-442318"
   }
  ]
 }
