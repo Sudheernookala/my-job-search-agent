@@ -1,7 +1,70 @@
 {
- "generated_at": "2026-12-23T15:55:24+00:00",
+ "generated_at": "2026-12-24T15:49:39+00:00",
  "retention_days": 30,
  "jobs": [
+  {
+   "date_found": "2026-12-24",
+   "source": "Arbeitnow",
+   "company": "Malt",
+   "location": "Paris",
+   "title": "Staff Engineer Platform",
+   "tech_stack": "Java, Spring Boot, TypeScript, Kafka, Docker, Kubernetes",
+   "contact_info": "https://www.arbeitnow.fr/jobs/companies/malt/staff-engineer-platform-paris-3343"
+  },
+  {
+   "date_found": "2026-12-24",
+   "source": "Arbeitnow",
+   "company": "Makersite GmbH",
+   "location": "Germany",
+   "title": "Senior Product Engineer (m/f/x)",
+   "tech_stack": "Java, Angular",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/senior-product-engineer-germany-58450"
+  },
+  {
+   "date_found": "2026-12-24",
+   "source": "Arbeitnow",
+   "company": "isaraerospace",
+   "location": "Parsdorf, Bavaria",
+   "title": "Application Software Engineer, Data & Analytics (f/m/d)",
+   "tech_stack": "Java, React, TypeScript, Kafka",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/isaraerospace/application-software-engineer-data-analytics-parsdorf-bavaria-70139"
+  },
+  {
+   "date_found": "2026-12-24",
+   "source": "Arbeitnow",
+   "company": "isaraerospace",
+   "location": "Parsdorf, Bavaria",
+   "title": "AI Solutions Engineer, Business Automation (f/m/d)",
+   "tech_stack": "TypeScript",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/isaraerospace/ai-solutions-engineer-business-automation-parsdorf-bavaria-464305"
+  },
+  {
+   "date_found": "2026-12-24",
+   "source": "Arbeitnow",
+   "company": "hellofresh",
+   "location": "Berlin, Berlin",
+   "title": "Director of Engineering, Supply Chain Technology (all genders)",
+   "tech_stack": "Java, React",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/hellofresh/director-of-engineering-supply-chain-technology-all-genders-berlin-berlin-216367"
+  },
+  {
+   "date_found": "2026-12-24",
+   "source": "Jobicy",
+   "company": "ecosio",
+   "location": "Austria,  Croatia,  Germany,  Hungary,  Italy,  Portugal,  Spain,  UK",
+   "title": "Full Stack Developer - Java & React (f/m/d)",
+   "tech_stack": "Java, Spring Boot, Angular, React, TypeScript, Kubernetes, AWS",
+   "contact_info": "https://jobicy.com/jobs/170993-full-stack-developer-java-react-f-m-d-5"
+  },
+  {
+   "date_found": "2026-12-24",
+   "source": "Arbeitnow",
+   "company": "boxinc",
+   "location": "Amsterdam",
+   "title": "Fullstack Software Engineer III, AMS",
+   "tech_stack": "Java, React, TypeScript, Docker, Kubernetes, AWS",
+   "contact_info": "https://www.arbeitnow.nl/jobs/companies/boxinc/fullstack-software-engineer-iii-ams-amsterdam-299222"
+  },
   {
    "date_found": "2026-12-23",
    "source": "Arbeitnow",
@@ -982,87 +1045,6 @@
    "title": "Senior Engineering Team Lead",
    "tech_stack": "Java, Kafka, Kubernetes, AWS",
    "contact_info": "https://www.arbeitnow.fr/jobs/companies/adikteev/remote-senior-engineering-team-lead-paris-127335"
-  },
-  {
-   "date_found": "2026-11-24",
-   "source": "Jobicy",
-   "company": "Zone &#038; Co",
-   "location": "Czechia",
-   "title": "AI Software Engineer",
-   "tech_stack": "AWS",
-   "contact_info": "https://jobicy.com/jobs/153823-ai-software-engineer"
-  },
-  {
-   "date_found": "2026-11-24",
-   "source": "Jobicy",
-   "company": "Twilio",
-   "location": "Ireland,  UK",
-   "title": "Presales Engineer",
-   "tech_stack": "Java, React",
-   "contact_info": "https://jobicy.com/jobs/156788-presales-engineer"
-  },
-  {
-   "date_found": "2026-11-24",
-   "source": "Arbeitnow",
-   "company": "Swisscom",
-   "location": "Rotterdam, Zuid-Holland, Netherlands",
-   "title": "IT Internship - Fullstack Engineer: Agentic AI in Billing",
-   "tech_stack": "AWS",
-   "contact_info": "https://www.arbeitnow.nl/jobs/companies/swisscom/it-internship-fullstack-engineer-agentic-ai-in-billing-rotterdam-256959"
-  },
-  {
-   "date_found": "2026-11-24",
-   "source": "Arbeitnow",
-   "company": "Publitas.com B.V.",
-   "location": "Remote job",
-   "title": "Staff Product Engineer ( SaaS / Remote )",
-   "tech_stack": "React, TypeScript",
-   "contact_info": "https://www.arbeitnow.nl/jobs/companies/publitascom-bv/staff-product-engineer-saas-remote-amsterdam-176256"
-  },
-  {
-   "date_found": "2026-11-24",
-   "source": "Arbeitnow",
-   "company": "Getyourguide",
-   "location": "Berlin",
-   "title": "Senior Software Engineer (Frontend focused)",
-   "tech_stack": "Java, Spring Boot, React, TypeScript",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/getyourguide/senior-software-engineer-frontend-focused-berlin-282888"
-  },
-  {
-   "date_found": "2026-11-24",
-   "source": "Arbeitnow",
-   "company": "Doctolib",
-   "location": "Berlin",
-   "title": "Senior Software Engineer FullStack Kotlin / React - Berlin (f/m/d)",
-   "tech_stack": "Java, React, TypeScript",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/doctolib/senior-software-engineer-fullstack-kotlin-react-berlin-72632"
-  },
-  {
-   "date_found": "2026-11-24",
-   "source": "Jobicy",
-   "company": "Canonical",
-   "location": "EMEA",
-   "title": "Engineering Director - Commercial Systems",
-   "tech_stack": "Java",
-   "contact_info": "https://jobicy.com/jobs/156570-engineering-director-commercial-systems"
-  },
-  {
-   "date_found": "2026-11-24",
-   "source": "Jobicy",
-   "company": "Banyan Software",
-   "location": "Belgium,  Germany,  Netherlands,  UK",
-   "title": "Forward Deployed Engineer",
-   "tech_stack": "Java, React, TypeScript, Docker, Kubernetes, AWS",
-   "contact_info": "https://jobicy.com/jobs/156602-forward-deployed-engineer-8"
-  },
-  {
-   "date_found": "2026-11-24",
-   "source": "Arbeitnow",
-   "company": "Addepar1",
-   "location": "Edinburgh",
-   "title": "Sr. Full-Stack Software Engineer - Feed & Workflow Intelligence (EDI)",
-   "tech_stack": "Java, React, AWS",
-   "contact_info": "https://www.arbeitnow.co.uk/jobs/companies/addepar1/sr-full-stack-software-engineer-feed-workflow-intelligence-edi-edinburgh-480970"
   }
  ]
 }
