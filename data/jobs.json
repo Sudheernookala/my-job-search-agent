@@ -1,7 +1,43 @@
 {
- "generated_at": "2026-12-24T15:49:39+00:00",
+ "generated_at": "2026-12-25T15:54:13+00:00",
  "retention_days": 30,
  "jobs": [
+  {
+   "date_found": "2026-12-25",
+   "source": "Arbeitnow",
+   "company": "Spread Group",
+   "location": "Leipzig, Sachsen, Germany",
+   "title": "Fullstack Engineer with Frontend Focus (f/m/d)",
+   "tech_stack": "Java, React, TypeScript",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/spread-group/fullstack-engineer-with-frontend-focus-leipzig-485390"
+  },
+  {
+   "date_found": "2026-12-25",
+   "source": "Arbeitnow",
+   "company": "Makersite GmbH",
+   "location": "Remote job",
+   "title": "Senior Product Engineer (m/f/x)",
+   "tech_stack": "Java, Angular",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-product-engineer-germany-133291"
+  },
+  {
+   "date_found": "2026-12-25",
+   "source": "Arbeitnow",
+   "company": "Lemlist",
+   "location": "Paris",
+   "title": "Senior Fullstack TS Developer (backend-oriented)",
+   "tech_stack": "TypeScript",
+   "contact_info": "https://www.arbeitnow.fr/jobs/companies/lemlist/senior-fullstack-ts-developer-backend-oriented-paris-20824"
+  },
+  {
+   "date_found": "2026-12-25",
+   "source": "Jobicy",
+   "company": "Canonical",
+   "location": "EMEA",
+   "title": "Engineering Director - Commercial Systems",
+   "tech_stack": "Java",
+   "contact_info": "https://jobicy.com/jobs/171305-engineering-director-commercial-systems-2"
+  },
   {
    "date_found": "2026-12-24",
    "source": "Arbeitnow",
@@ -1009,42 +1045,6 @@
    "title": "Senior Product Engineer (Full Stack)",
    "tech_stack": "Java, Spring Boot, React, TypeScript, AWS",
    "contact_info": "https://www.arbeitnow.com/jobs/companies/andercore/senior-product-engineer-full-stack-berlin-49635"
-  },
-  {
-   "date_found": "2026-11-25",
-   "source": "Arbeitnow",
-   "company": "Vexcash AG",
-   "location": "Berlin",
-   "title": "Software C# .Net Senior Developer (all genders)",
-   "tech_stack": "TypeScript",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/vexcash-ag/software-c-net-senior-developer-all-genders-berlin-294928"
-  },
-  {
-   "date_found": "2026-11-25",
-   "source": "Arbeitnow",
-   "company": "GreenFlux",
-   "location": "Amsterdam, Noord-Holland, Netherlands",
-   "title": "Senior Software Engineer",
-   "tech_stack": "TypeScript",
-   "contact_info": "https://www.arbeitnow.nl/jobs/companies/greenflux/senior-software-engineer-amsterdam-48232"
-  },
-  {
-   "date_found": "2026-11-25",
-   "source": "Arbeitnow",
-   "company": "ecosio",
-   "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
-   "title": "Full Stack Developer - Java & React (f/m/d)",
-   "tech_stack": "Java, Spring Boot, Angular, React, TypeScript, Kubernetes, AWS",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-full-stack-developer-java-react-492442"
-  },
-  {
-   "date_found": "2026-11-25",
-   "source": "Arbeitnow",
-   "company": "Adikteev",
-   "location": "Remote job",
-   "title": "Senior Engineering Team Lead",
-   "tech_stack": "Java, Kafka, Kubernetes, AWS",
-   "contact_info": "https://www.arbeitnow.fr/jobs/companies/adikteev/remote-senior-engineering-team-lead-paris-127335"
   }
  ]
 }
