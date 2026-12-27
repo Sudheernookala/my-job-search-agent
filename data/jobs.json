@@ -1,7 +1,52 @@
 {
- "generated_at": "2026-12-26T15:03:16+00:00",
+ "generated_at": "2026-12-27T15:30:47+00:00",
  "retention_days": 30,
  "jobs": [
+  {
+   "date_found": "2026-12-27",
+   "source": "Jobicy",
+   "company": "Twilio",
+   "location": "Ireland,  Spain,  UK",
+   "title": "Presales Engineer (German speaker)",
+   "tech_stack": "Java, Angular, React",
+   "contact_info": "https://jobicy.com/jobs/171859-presales-engineer-german-speaker"
+  },
+  {
+   "date_found": "2026-12-27",
+   "source": "Arbeitnow",
+   "company": "Secfix",
+   "location": "Remote - Munich",
+   "title": "Tech Lead",
+   "tech_stack": "Java, Spring Boot, Angular, AWS",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/secfix/tech-lead-munich-116447"
+  },
+  {
+   "date_found": "2026-12-27",
+   "source": "Arbeitnow",
+   "company": "Researchgate",
+   "location": "Berlin",
+   "title": "Senior Frontend Engineer - React",
+   "tech_stack": "React, TypeScript",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/researchgate/senior-frontend-engineer-react-berlin-145815"
+  },
+  {
+   "date_found": "2026-12-27",
+   "source": "Jobicy",
+   "company": "Nebius",
+   "location": "Europe",
+   "title": "Senior Software Engineer (Repository team)",
+   "tech_stack": "Java",
+   "contact_info": "https://jobicy.com/jobs/171905-senior-software-engineer-repository-team"
+  },
+  {
+   "date_found": "2026-12-27",
+   "source": "Arbeitnow",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Bautzen, Sachsen, Deutschland",
+   "title": "(Senior) AI Engineer (m/w/d)",
+   "tech_stack": "React, TypeScript",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-ai-engineer-bautzen-78927"
+  },
   {
    "date_found": "2026-12-26",
    "source": "Arbeitnow",
