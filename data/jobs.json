@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T15:30:47+00:00",
+ "generated_at": "2026-12-28T19:18:33+00:00",
  "retention_days": 30,
  "jobs": [
   {
@@ -1018,96 +1018,6 @@
    "title": "Senior Full Stack Product Engineer (TypeScript)",
    "tech_stack": "React, TypeScript, Kubernetes, AWS",
    "contact_info": "https://jobicy.com/jobs/151824-senior-full-stack-product-engineer-typescript"
-  },
-  {
-   "date_found": "2026-11-28",
-   "source": "Jobicy",
-   "company": "Vonage",
-   "location": "Spain",
-   "title": "Software Engineer",
-   "tech_stack": "Java, Spring Boot, Kafka, Docker, Kubernetes, AWS",
-   "contact_info": "https://jobicy.com/jobs/164580-software-engineer-16"
-  },
-  {
-   "date_found": "2026-11-28",
-   "source": "Jobicy",
-   "company": "Twilio",
-   "location": "Ireland",
-   "title": "Staff Data Engineer",
-   "tech_stack": "Java, Kafka, Docker, Kubernetes, AWS",
-   "contact_info": "https://jobicy.com/jobs/164604-staff-data-engineer-6"
-  },
-  {
-   "date_found": "2026-11-28",
-   "source": "Jobicy",
-   "company": "Twilio",
-   "location": "Ireland,  Spain,  UK",
-   "title": "Presales Engineer",
-   "tech_stack": "Java, Angular, React",
-   "contact_info": "https://jobicy.com/jobs/164600-presales-engineer-2"
-  },
-  {
-   "date_found": "2026-11-28",
-   "source": "Jobicy",
-   "company": "Twilio",
-   "location": "Ireland",
-   "title": "Software Engineer",
-   "tech_stack": "Java, React, TypeScript, Kafka, Kubernetes, AWS",
-   "contact_info": "https://jobicy.com/jobs/164483-software-engineer-15"
-  },
-  {
-   "date_found": "2026-11-28",
-   "source": "Arbeitnow",
-   "company": "Proton",
-   "location": "London",
-   "title": "Senior Product Engineer (Full-Stack)",
-   "tech_stack": "Java, React, TypeScript",
-   "contact_info": "https://www.arbeitnow.co.uk/jobs/companies/proton/senior-product-engineer-full-stack-london-202536"
-  },
-  {
-   "date_found": "2026-11-28",
-   "source": "Jobicy",
-   "company": "Ping Identity",
-   "location": "UK",
-   "title": "Technical Account Manager",
-   "tech_stack": "Java",
-   "contact_info": "https://jobicy.com/jobs/157348-technical-account-manager-10"
-  },
-  {
-   "date_found": "2026-11-28",
-   "source": "Jobicy",
-   "company": "LastPass",
-   "location": "Hungary",
-   "title": "Senior Frontend Engineer",
-   "tech_stack": "React, TypeScript",
-   "contact_info": "https://jobicy.com/jobs/164578-senior-frontend-engineer-3"
-  },
-  {
-   "date_found": "2026-11-28",
-   "source": "Arbeitnow",
-   "company": "Doctolib",
-   "location": "Paris",
-   "title": "AI Engineer Intern (x/f/m) - Paris",
-   "tech_stack": "Java, React, TypeScript",
-   "contact_info": "https://www.arbeitnow.fr/jobs/companies/doctolib/ai-engineer-intern-paris-levallois-perret-132709"
-  },
-  {
-   "date_found": "2026-11-28",
-   "source": "Jobicy",
-   "company": "Canonical",
-   "location": "Anywhere",
-   "title": "Software Engineering Director",
-   "tech_stack": "React, TypeScript",
-   "contact_info": "https://jobicy.com/jobs/149571-software-engineering-director"
-  },
-  {
-   "date_found": "2026-11-28",
-   "source": "Jobicy",
-   "company": "Canonical",
-   "location": "Anywhere",
-   "title": "Engineering Manager",
-   "tech_stack": "React, TypeScript",
-   "contact_info": "https://jobicy.com/jobs/149575-engineering-manager"
   }
  ]
 }
