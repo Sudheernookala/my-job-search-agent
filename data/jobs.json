@@ -1,7 +1,52 @@
 {
- "generated_at": "2026-12-28T19:18:33+00:00",
+ "generated_at": "2026-12-29T16:41:34+00:00",
  "retention_days": 30,
  "jobs": [
+  {
+   "date_found": "2026-12-29",
+   "source": "Jobicy",
+   "company": "Twilio",
+   "location": "Ireland",
+   "title": "Staff Data Engineer",
+   "tech_stack": "Java, Kafka, Docker, Kubernetes, AWS",
+   "contact_info": "https://jobicy.com/jobs/173099-staff-data-engineer"
+  },
+  {
+   "date_found": "2026-12-29",
+   "source": "Arbeitnow",
+   "company": "samedi GmbH",
+   "location": "Berlin",
+   "title": "Senior Software Engineer (d/f/m)",
+   "tech_stack": "Docker, Kubernetes",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/samedi-gmbh/senior-software-engineer-berlin-52726"
+  },
+  {
+   "date_found": "2026-12-29",
+   "source": "Arbeitnow",
+   "company": "MRP My Recruitment Partners Ltd.",
+   "location": "Berlin",
+   "title": "Senior Full-Stack Developer (m/w/d) – PHP/Symfony – Berlin",
+   "tech_stack": "React, Docker",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/mrp-my-recruitment-partners-ltd/senior-full-stack-developer-php-symfony-berlin-195904"
+  },
+  {
+   "date_found": "2026-12-29",
+   "source": "Arbeitnow",
+   "company": "Makersite GmbH",
+   "location": "Remote job",
+   "title": "Senior Product Engineer (m/f/x)",
+   "tech_stack": "Java, Angular",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-product-engineer-germany-76337"
+  },
+  {
+   "date_found": "2026-12-29",
+   "source": "Arbeitnow",
+   "company": "Girona Softwareentwicklung GmbH",
+   "location": "Berlin",
+   "title": "Senior Full-Stack Developer (m/w/d) – PHP/Symfony",
+   "tech_stack": "React, Docker",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/girona-softwareentwicklung-gmbh/senior-full-stack-developer-php-symfony-berlin-419864"
+  },
   {
    "date_found": "2026-12-27",
    "source": "Jobicy",
@@ -991,33 +1036,6 @@
    "title": "Customer Success B2B + Performance-Marketing-Manager/in B2B (m/w/d) 20h/w",
    "tech_stack": "React",
    "contact_info": "https://www.arbeitnow.com/jobs/companies/unaice-gmbh/customer-success-b2b-performance-marketing-manager-in-b2b-20h-w-werther-361481"
-  },
-  {
-   "date_found": "2026-11-29",
-   "source": "Jobicy",
-   "company": "Nebius",
-   "location": "Europe,  Israel",
-   "title": "Senior Site Reliability Engineer (DevTools)",
-   "tech_stack": "Java",
-   "contact_info": "https://jobicy.com/jobs/164785-senior-site-reliability-engineer-devtools-2"
-  },
-  {
-   "date_found": "2026-11-29",
-   "source": "Jobicy",
-   "company": "Nebius",
-   "location": "Europe",
-   "title": "Senior Application Security Engineer",
-   "tech_stack": "Java",
-   "contact_info": "https://jobicy.com/jobs/164762-senior-application-security-engineer-6"
-  },
-  {
-   "date_found": "2026-11-29",
-   "source": "Jobicy",
-   "company": "Maze",
-   "location": "Canada,  Ireland,  Netherlands,  Portugal,  Spain,  UK",
-   "title": "Senior Full Stack Product Engineer (TypeScript)",
-   "tech_stack": "React, TypeScript, Kubernetes, AWS",
-   "contact_info": "https://jobicy.com/jobs/151824-senior-full-stack-product-engineer-typescript"
   }
  ]
 }
