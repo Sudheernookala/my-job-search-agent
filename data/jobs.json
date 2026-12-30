@@ -1,7 +1,52 @@
 {
- "generated_at": "2026-12-29T16:41:34+00:00",
+ "generated_at": "2026-12-30T16:23:05+00:00",
  "retention_days": 30,
  "jobs": [
+  {
+   "date_found": "2026-12-30",
+   "source": "Jobicy",
+   "company": "Nebius",
+   "location": "Europe,  Israel",
+   "title": "Senior Site Reliability Engineer (DevTools)",
+   "tech_stack": "Java",
+   "contact_info": "https://jobicy.com/jobs/173474-senior-site-reliability-engineer-devtools"
+  },
+  {
+   "date_found": "2026-12-30",
+   "source": "Jobicy",
+   "company": "Nebius",
+   "location": "Europe",
+   "title": "Senior Application Security Engineer",
+   "tech_stack": "Java",
+   "contact_info": "https://jobicy.com/jobs/173402-senior-application-security-engineer-2"
+  },
+  {
+   "date_found": "2026-12-30",
+   "source": "Arbeitnow",
+   "company": "MRP My Recruitment Partners Ltd.",
+   "location": "Berlin, Brandenburg, Germany",
+   "title": "Senior Full-Stack Developer (m/w/d) – PHP/Symfony – Berlin",
+   "tech_stack": "React, Docker",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/mrp-my-recruitment-partners-ltd/senior-full-stack-developer-php-symfony-berlin-172357"
+  },
+  {
+   "date_found": "2026-12-30",
+   "source": "Jobicy",
+   "company": "Maze",
+   "location": "Canada,  Netherlands,  Portugal,  Spain,  UK",
+   "title": "Senior Full Stack Product Engineer (TypeScript)",
+   "tech_stack": "React, TypeScript, Kubernetes, AWS",
+   "contact_info": "https://jobicy.com/jobs/173309-senior-full-stack-product-engineer-typescript-2"
+  },
+  {
+   "date_found": "2026-12-30",
+   "source": "Arbeitnow",
+   "company": "Lithic",
+   "location": "Remote - USA, Canada (British Columbia or Ontario), or Europe (Czech Republic, or Poland)",
+   "title": "Senior Software Engineer, Card Authorization",
+   "tech_stack": "Java",
+   "contact_info": "https://www.arbeitnow.nl/jobs/companies/lithic/remote-senior-software-engineer-card-authorization-54063"
+  },
   {
    "date_found": "2026-12-29",
    "source": "Jobicy",
@@ -1018,24 +1063,6 @@
    "title": "Engineering Manager - Digital Payment (f/m/d)",
    "tech_stack": "React, TypeScript, Docker",
    "contact_info": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/engineering-manager-digital-payment-lille-upline-nord-491780"
-  },
-  {
-   "date_found": "2026-11-30",
-   "source": "Arbeitnow",
-   "company": "Wintama IT Solutions GmbH",
-   "location": "Grünwald",
-   "title": "Senior Fullstack Developer:in (Java + Spring Boot / Angular)",
-   "tech_stack": "Java, Spring Boot, Angular, Docker, Kubernetes",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/wintama-it-solutions-gmbh/senior-fullstack-developerin-java-spring-boot-angular-grunwald-322893"
-  },
-  {
-   "date_found": "2026-11-30",
-   "source": "Arbeitnow",
-   "company": "uNaice GmbH",
-   "location": "Werther",
-   "title": "Customer Success B2B + Performance-Marketing-Manager/in B2B (m/w/d) 20h/w",
-   "tech_stack": "React",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/unaice-gmbh/customer-success-b2b-performance-marketing-manager-in-b2b-20h-w-werther-361481"
   }
  ]
 }
