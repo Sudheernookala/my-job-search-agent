@@ -1,7 +1,16 @@
 {
- "generated_at": "2026-12-30T16:23:05+00:00",
+ "generated_at": "2026-12-31T16:37:31+00:00",
  "retention_days": 30,
  "jobs": [
+  {
+   "date_found": "2026-12-31",
+   "source": "Arbeitnow",
+   "company": "adjoe",
+   "location": "Hamburg",
+   "title": "Tech Director - Mobile (f/m/d)",
+   "tech_stack": "Java, React, TypeScript, Kafka, AWS",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/adjoe/tech-director-mobile-hamburg-83316"
+  },
   {
    "date_found": "2026-12-30",
    "source": "Jobicy",
