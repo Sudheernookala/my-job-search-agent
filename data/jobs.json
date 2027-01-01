@@ -1,7 +1,61 @@
 {
- "generated_at": "2026-12-31T16:37:31+00:00",
+ "generated_at": "2027-01-01T16:51:29+00:00",
  "retention_days": 30,
  "jobs": [
+  {
+   "date_found": "2027-01-01",
+   "source": "Arbeitnow",
+   "company": "virtual7 GmbH",
+   "location": "Hamburg, Hamburg, Deutschland",
+   "title": "Senior Java Fullstack Developer (m/w/d)",
+   "tech_stack": "Java, React, TypeScript, Docker, Kubernetes",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-484621"
+  },
+  {
+   "date_found": "2027-01-01",
+   "source": "Arbeitnow",
+   "company": "virtual7 GmbH",
+   "location": "Hamburg, Hamburg, Deutschland",
+   "title": "(Senior) Java Fullstack Developer (m/w/d)",
+   "tech_stack": "Java, React",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-490584"
+  },
+  {
+   "date_found": "2027-01-01",
+   "source": "Arbeitnow",
+   "company": "Propellerhead",
+   "location": "Amsterdam",
+   "title": "Move to New Zealand - Senior Software Engineer",
+   "tech_stack": "Java, React, TypeScript, AWS",
+   "contact_info": "https://www.arbeitnow.nl/jobs/companies/propellerhead/move-to-new-zealand-senior-software-engineer-amsterdam-430820"
+  },
+  {
+   "date_found": "2027-01-01",
+   "source": "Arbeitnow",
+   "company": "Doctolib",
+   "location": "Paris",
+   "title": "Senior Agents Platform Engineer (x/f/m)",
+   "tech_stack": "Java, React, TypeScript, Docker, Kubernetes, AWS",
+   "contact_info": "https://www.arbeitnow.fr/jobs/companies/doctolib/senior-agents-platform-engineer-levallois-perret-295335"
+  },
+  {
+   "date_found": "2027-01-01",
+   "source": "Arbeitnow",
+   "company": "Doctolib",
+   "location": "Paris",
+   "title": "Senior IA Inference Engineer (x/f/m)",
+   "tech_stack": "Java, React, TypeScript, Docker, Kubernetes, AWS",
+   "contact_info": "https://www.arbeitnow.fr/jobs/companies/doctolib/senior-ia-inference-engineer-levallois-perret-384250"
+  },
+  {
+   "date_found": "2027-01-01",
+   "source": "Arbeitnow",
+   "company": "Doctolib",
+   "location": "Paris",
+   "title": "Senior Machine Learning Engineer - Applied AI & LLMs (x/f/m)",
+   "tech_stack": "Java, React, TypeScript",
+   "contact_info": "https://www.arbeitnow.fr/jobs/companies/doctolib/senior-machine-learning-engineer-applied-ai-llms-levallois-perret-133050"
+  },
   {
    "date_found": "2026-12-31",
    "source": "Arbeitnow",
@@ -1036,42 +1090,6 @@
    "title": "Senior Backend Engineer (Java) — IoT Remote Monitoring & Energy Management System",
    "tech_stack": "Java, Spring Boot, React, Kafka, Docker, Kubernetes, AWS",
    "contact_info": "https://www.arbeitnow.com/jobs/companies/neuverge-tron/senior-backend-engineer-java-iot-remote-monitoring-energy-management-system-munich-92694"
-  },
-  {
-   "date_found": "2026-12-02",
-   "source": "Arbeitnow",
-   "company": "TechBiz Global GmbH",
-   "location": "Remote job",
-   "title": "Senior/Leading Software Engineer (fintech)",
-   "tech_stack": "Angular, React, TypeScript, Docker, AWS",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/techbiz-global-gmbh/remote-senior-leading-software-engineer-fintech-berlin-499435"
-  },
-  {
-   "date_found": "2026-12-02",
-   "source": "Arbeitnow",
-   "company": "Kraken",
-   "location": "United Kingdom",
-   "title": "Senior Software Engineer - Web/Mobile - Kraken Pro",
-   "tech_stack": "Java, React, TypeScript",
-   "contact_info": "https://www.arbeitnow.co.uk/jobs/companies/kraken/senior-software-engineer-web-mobile-kraken-pro-london-432066"
-  },
-  {
-   "date_found": "2026-12-02",
-   "source": "Jobicy",
-   "company": "Dropbox",
-   "location": "Poland",
-   "title": "Full Stack Product Software Engineer",
-   "tech_stack": "Angular, React",
-   "contact_info": "https://jobicy.com/jobs/165217-full-stack-product-software-engineer-2"
-  },
-  {
-   "date_found": "2026-12-02",
-   "source": "Arbeitnow",
-   "company": "Decathlontechnology",
-   "location": "Lille, Upline, Nord",
-   "title": "Engineering Manager - Digital Payment (f/m/d)",
-   "tech_stack": "React, TypeScript, Docker",
-   "contact_info": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/engineering-manager-digital-payment-lille-upline-nord-491780"
   }
  ]
 }
