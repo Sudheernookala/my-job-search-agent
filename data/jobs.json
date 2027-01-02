@@ -1,7 +1,70 @@
 {
- "generated_at": "2027-01-01T16:51:29+00:00",
+ "generated_at": "2027-01-02T15:37:54+00:00",
  "retention_days": 30,
  "jobs": [
+  {
+   "date_found": "2027-01-02",
+   "source": "Arbeitnow",
+   "company": "Mistral.ai",
+   "location": "London",
+   "title": "Associate AI Deployment Strategist",
+   "tech_stack": "Java, Spring Boot",
+   "contact_info": "https://www.arbeitnow.co.uk/jobs/companies/mistralai/associate-ai-deployment-strategist-london-407027"
+  },
+  {
+   "date_found": "2027-01-02",
+   "source": "Arbeitnow",
+   "company": "Makersite GmbH",
+   "location": "Remote job",
+   "title": "Senior Product Engineer (m/f/x)",
+   "tech_stack": "Java, Angular",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-product-engineer-germany-108121"
+  },
+  {
+   "date_found": "2027-01-02",
+   "source": "Arbeitnow",
+   "company": "idnow",
+   "location": "Rennes, Ille-et-Vilaine",
+   "title": "Solution Engineer (f/m/d)",
+   "tech_stack": "Java, React, AWS",
+   "contact_info": "https://www.arbeitnow.fr/jobs/companies/idnow/solution-engineer-rennes-ille-et-vilaine-15708"
+  },
+  {
+   "date_found": "2027-01-02",
+   "source": "Arbeitnow",
+   "company": "Ecosia",
+   "location": "Berlin / fully remote",
+   "title": "Senior Software Engineer (Frontend focus)",
+   "tech_stack": "React, TypeScript, Kubernetes, AWS",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/ecosia/senior-software-engineer-frontend-focus-berlin-122443"
+  },
+  {
+   "date_found": "2027-01-02",
+   "source": "Arbeitnow",
+   "company": "Ecosia",
+   "location": "Berlin / fully remote",
+   "title": "Senior Software Engineer (Frontend focus, Parental cover)",
+   "tech_stack": "TypeScript, Kubernetes, AWS",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/ecosia/senior-software-engineer-frontend-focus-parental-cover-berlin-295986"
+  },
+  {
+   "date_found": "2027-01-02",
+   "source": "Arbeitnow",
+   "company": "Doctolib",
+   "location": "Berlin",
+   "title": "Engineering Manager - Design System (x/f/m)",
+   "tech_stack": "Java, React, TypeScript",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/doctolib/engineering-manager-design-system-berlin-273109"
+  },
+  {
+   "date_found": "2027-01-02",
+   "source": "Arbeitnow",
+   "company": "bunch",
+   "location": "Berlin",
+   "title": "(Senior) Backend Engineer (f/m/d)",
+   "tech_stack": "Spring Boot, React, TypeScript, Kubernetes, AWS",
+   "contact_info": "https://www.arbeitnow.com/jobs/companies/bunch/senior-backend-engineer-berlin-138038"
+  },
   {
    "date_found": "2027-01-01",
    "source": "Arbeitnow",
@@ -1081,15 +1144,6 @@
    "title": "(Lead-) Software Engineer / Energie-Startup (m/w/d)",
    "tech_stack": "React, TypeScript, Docker",
    "contact_info": "https://www.arbeitnow.com/jobs/companies/gridty/lead-software-engineer-energie-startup-cologne-255878"
-  },
-  {
-   "date_found": "2026-12-03",
-   "source": "Arbeitnow",
-   "company": "Neuverge Tron",
-   "location": "Munich, Germany",
-   "title": "Senior Backend Engineer (Java) — IoT Remote Monitoring & Energy Management System",
-   "tech_stack": "Java, Spring Boot, React, Kafka, Docker, Kubernetes, AWS",
-   "contact_info": "https://www.arbeitnow.com/jobs/companies/neuverge-tron/senior-backend-engineer-java-iot-remote-monitoring-energy-management-system-munich-92694"
   }
  ]
 }
